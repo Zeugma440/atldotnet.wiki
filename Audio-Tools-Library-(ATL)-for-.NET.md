@@ -54,6 +54,8 @@ Audio Interchange File Format | .AIF, .AIFF, .AIFC | | yes | | yes
 Digital Theatre System | .DTS | | | | 
 Direct Stream Digital | .DSD, .DSF | | yes | | 
 Dolby Digital | .AC3 |  | | yes | 
+
+
 Extended Module|.XM| | | |yes (2)|
 Free Lossless Audio Codec|.FLAC| |yes| |yes|
 Impulse Tracker|.IT| | | |yes (2)|
