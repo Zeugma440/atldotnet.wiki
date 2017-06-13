@@ -49,7 +49,7 @@ When encountering corrupted or unsupported data, ATL fires its own events in an 
 
 The logging system implements the Observer design pattern, with an additional feature allowing asynchronous callbacks. The principle is the following :
 
-* Any app that needs to "follow" the ATL log will have to dynamically register a custom class implementing the ILogDevice interface by calling {{Log.Register}}
+* Any app that needs to "follow" the ATL log will have to dynamically register a custom class implementing the ILogDevice interface by calling `Log.Register`
 * Each time ATL has something important to say, it sends a message in the Log class
 * Upon receiving that message, the Log class 
 	* sends that very same message to all its subscribers
@@ -60,6 +60,6 @@ The logging system implements the Observer design pattern, with an additional fe
 **By default, logging is synchronous**, which means subscribers get notified as soon as a new message is fired.
 However, you might not want to receive messages at that moment for various reasons (e.g. being in a thread where the ILogDevice you registered cannot be called).
 
-In that case, you can choose to programmatically disable synchronicity by calling {{Log.SwitchAsync}}, and re-enable it with {{Log.SwitchSync}}.
+In that case, you can choose to programmatically disable synchronicity by calling `Log.SwitchAsync`, and re-enable it with `Log.SwitchSync`.
 
 During that period **when logging is asynchronous, your ILogDevice will not be automatically notified of any new message ATL might fire**. You will need to manually call `Log.FlushQueue` at the moment (in our case : in the thread) of your choice for all the latest messages to be sent to you.
