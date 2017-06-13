@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 **Integration**
 
 [OK, I've downloaded the library. Now what ? Where do I start ?](#FAQI.1)
