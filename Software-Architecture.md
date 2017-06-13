@@ -62,4 +62,4 @@ However, you might not want to receive messages at that moment for various reaso
 
 In that case, you can choose to programmatically disable synchronicity by calling {{Log.SwitchAsync}}, and re-enable it with {{Log.SwitchSync}}.
 
-During that period **when logging is asynchronous, your ILogDevice will not be automatically notified of any new message ATL might fire**. You will need to manually call {{Log.FlushQueue}} at the moment (in our case : in the thread) of your choice for all the latest messages to be sent to you.
+During that period **when logging is asynchronous, your ILogDevice will not be automatically notified of any new message ATL might fire**. You will need to manually call `Log.FlushQueue` at the moment (in our case : in the thread) of your choice for all the latest messages to be sent to you.
