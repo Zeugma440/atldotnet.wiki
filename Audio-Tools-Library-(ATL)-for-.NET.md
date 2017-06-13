@@ -48,7 +48,9 @@ Please refer to the [Code snippets section of the Documentation](Usage-_-Code-sn
 NB1 : Empty cells mean "not applicable for this audio format"
 NB2 : All metadata is read according to Unicode/UTF-8 encoding when applicable, which means any "foreign" character (japanese, chinese, cyrillic...) **will** be recognized and displayed properly
 
+
 Audio format | Extensions | ID3v1.0-1.1 support | ID3v2.2-2.4 support | APEtag 1.0-2.0 support | Format-specific tagging support
+---|---|---|---|---|---
 Advanced Audio Coding, Apple Lossless (ALAC) | .AAC, .MP4, .M4A | yes | yes | yes | yes
 Audio Interchange File Format | .AIF, .AIFF, .AIFC |  | yes |  | yes
 Digital Theatre System | .DTS |  |  |  | 
