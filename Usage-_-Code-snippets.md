@@ -18,7 +18,9 @@
 
 
 <a id="base"/>
+
 ## Reading an audio file (audio data & single-tag)
+
 {{
 using ATL.AudioReaders;
 using System;
@@ -54,7 +56,9 @@ System.Console.WriteLine(theTrack.Comment);
 
 
 <a id="multipleTags"/>
+
 ## Reading an audio file (audio data & multiple tags)
+
 {{
 using ATL.AudioReaders;
 using System;
@@ -88,8 +92,10 @@ System.Console.WriteLine(theTrack.Genre);
 System.Console.WriteLine(theTrack.Comment);
 }}
 
-{anchor:audioOnly}
+<a id="audioOnly"/>
+
 ## Reading audio data only
+
 {{
 using ATL.AudioReaders;
 using System;
@@ -105,7 +111,9 @@ System.Console.WriteLine(AudioReaderFactory.CF_LOSSLESS == theReader.CodecFamily
 }}
 
 <a id="pics"/>
+
 ## Reading embedded pictures in a tag
+
 {{
 using ATL.AudioReaders;
 using System;
@@ -115,8 +123,11 @@ Track theTrack = new Track("../../Resources/01 - Title Screen_pic.mp3");
 
 Image picture = theTrack.GetEmbeddedPicture();
 }}
-{anchor:playlist}
+
+<a id="playlist"/>
+
 ## Reading playlist contents
+
 {{
 using ATL.PlaylistReaders;
 
@@ -129,7 +140,9 @@ foreach (string s in theReader.GetFiles())
 }}
 
 <a id="cue"/>
+
 ## Reading CUE Sheet contents
+
 {{
 using ATL.CatalogDataReaders;
 
@@ -144,7 +157,9 @@ foreach(Track t in theReader.Tracks)
 }}
 
 <a id="listSupport"/>
+
 ## Listing supported file formats
+
 {{
 using System;
 using System.Text;
@@ -167,6 +182,7 @@ filter.Remove(filter.Length - 1, 1);
 }}
 
 <a id="logging"/>
+
 ## Receiving ATL logs in your app
 
 {{
