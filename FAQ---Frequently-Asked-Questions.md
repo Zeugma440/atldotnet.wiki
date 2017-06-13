@@ -1,15 +1,23 @@
 # Frequently Asked Questions
 
 **Integration**
+
 [OK, I've downloaded the library. Now what ? Where do I start ?](#FAQI.1)
+
 [I'm not interested in contributing to ATL and I need the XXX feature for my app. When will the XXX feature be implemented ?](#FAQI.2)
+
 [Is there any way to see ATL in action on a specific music collection before integrating the library ?](#FAQI.3)
 
+
 **Development**
+
 [What are Dummy classes used for ?](#FAQD.1)
+
 [Really, some sections of the code could be better if XXX](#FAQD.3)
 
+
 **Misc.**
+
 [Help ! I don't know anything about programming, I just want to read XXX data from my audio files and write it into a list](#FAQM.1)
 
 
