@@ -38,8 +38,10 @@ Last but not least, ICatalogDataReader is aimed at being reused in the future as
 
 
 <a id="logging"/>
+
 ## Focus : Logging
-![](Software architecture_Logging.png)
+![](https://github.com/Zeugma440/atldotnet/blob/master/raw/Software%20architecture_Logging.png)
+
 NB : For the sake of readability, this diagram does not show methods related to synchronous / asynchronous logging
 
 ### How does it work ?
