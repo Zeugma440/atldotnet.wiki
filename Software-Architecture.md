@@ -20,10 +20,11 @@ Audio files, tag, playlist and cuesheet readers are all organized the same way :
 ![](https://github.com/Zeugma440/atldotnet/blob/master/raw/Software%20architecture_AudioBase.png)
 
 ### Playlists
-![](Software architecture_Playlists.png)
+![](https://github.com/Zeugma440/atldotnet/blob/master/raw/Software%20architecture_Playlists.png)
 
 ### Catalog data
-![](Software architecture_CatalogData.png)
+![](https://github.com/Zeugma440/atldotnet/blob/master/raw/Software%20architecture_CatalogData.png)
+
 
 ### Q&A
 
