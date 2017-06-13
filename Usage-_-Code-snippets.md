@@ -22,36 +22,36 @@
 ## Reading an audio file (audio data & single-tag)
 
 {{
-using ATL.AudioReaders;
-using System;
+	using ATL.AudioReaders;
+	using System;
 
-/* Set options for Metadata reader behaviour - this only needs to be done once, or not at all if relying on default settings */
+	/* Set options for Metadata reader behaviour - this only needs to be done once, or not at all if relying on default settings */
 
-MetaReaderFactory.GetInstance().CrossReading = false;                            // default behaviour anyway
+	MetaReaderFactory.GetInstance().CrossReading = false;                            // default behaviour anyway
 
-MetaReaderFactory.GetInstance().SetTagPriority(MetaReaderFactory.TAG_APE, 0);    // Most important tagging standard, will be exclusively read if found
+	MetaReaderFactory.GetInstance().SetTagPriority(MetaReaderFactory.TAG_APE, 0);    // Most important tagging standard, will be exclusively read if found
 
-MetaReaderFactory.GetInstance().SetTagPriority(MetaReaderFactory.TAG_ID3V2, 1);  // 2nd most important, will be exclusively read if no APEtag is found
+	MetaReaderFactory.GetInstance().SetTagPriority(MetaReaderFactory.TAG_ID3V2, 1);  // 2nd most important, will be exclusively read if no APEtag is found
 
-MetaReaderFactory.GetInstance().SetTagPriority(MetaReaderFactory.TAG_ID3V1, 2);  // 3rd most important, will be exclusively read if no ID3v2 is found
+	MetaReaderFactory.GetInstance().SetTagPriority(MetaReaderFactory.TAG_ID3V1, 2);  // 3rd most important, will be exclusively read if no ID3v2 is found
 
-/* end Set options */
+	/* end Set options */
 
-// Load audio file information into memory
-Track theTrack = new Track("../../Resources/01 - Title Screen.mp3");
+	// Load audio file information into memory
+	Track theTrack = new Track("../../Resources/01 - Title Screen.mp3");
 
-System.Console.WriteLine(theTrack.Duration);
-System.Console.WriteLine(theTrack.Bitrate);
-System.Console.WriteLine(theReader.IsVBR);
-System.Console.WriteLine(AudioReaderFactory.CF_LOSSY == theTrack.CodecFamily);
-System.Console.WriteLine(theTrack.Title);
-System.Console.WriteLine(theTrack.Artist);
-System.Console.WriteLine(theTrack.Album);
-System.Console.WriteLine(theTrack.Year);
-System.Console.WriteLine(theTrack.TrackNumber);
-System.Console.WriteLine(theTrack.DiscNumber);
-System.Console.WriteLine(theTrack.Genre);
-System.Console.WriteLine(theTrack.Comment);
+	System.Console.WriteLine(theTrack.Duration);
+	System.Console.WriteLine(theTrack.Bitrate);
+	System.Console.WriteLine(theReader.IsVBR);
+	System.Console.WriteLine(AudioReaderFactory.CF_LOSSY == theTrack.CodecFamily);
+	System.Console.WriteLine(theTrack.Title);
+	System.Console.WriteLine(theTrack.Artist);
+	System.Console.WriteLine(theTrack.Album);
+	System.Console.WriteLine(theTrack.Year);
+	System.Console.WriteLine(theTrack.TrackNumber);
+	System.Console.WriteLine(theTrack.DiscNumber);
+	System.Console.WriteLine(theTrack.Genre);
+	System.Console.WriteLine(theTrack.Comment);
 }}
 
 
@@ -110,7 +110,7 @@ System.Console.WriteLine(theReader.IsVBR);
 System.Console.WriteLine(AudioReaderFactory.CF_LOSSLESS == theReader.CodecFamily);
 }}
 
-<a id="pics"/>
+<a id="embeddedPics"/>
 
 ## Reading embedded pictures in a tag
 
