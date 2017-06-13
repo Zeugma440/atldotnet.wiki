@@ -1,13 +1,21 @@
 # Library usage / Code snippets
 
 [Reading an audio file (audio data & single-tag)](#base)
+
 [Reading an audio file (audio data & multiple tags)](#multipleTags)
+
 [Reading audio data only](#audioOnly)
+
 [Reading embedded pictures in a tag](#embeddedPics)
+
 [Reading playlist contents](#playlist)
+
 [Reading CUE Sheet contents](#cue)
+
 [Listing supported file formats](#listSupport)
+
 [Receiving ATL logs in your app](#logging)
+
 
 <a id="base"/>
 ## Reading an audio file (audio data & single-tag)
@@ -96,7 +104,7 @@ System.Console.WriteLine(theReader.IsVBR);
 System.Console.WriteLine(AudioReaderFactory.CF_LOSSLESS == theReader.CodecFamily);
 }}
 
-{anchor:pics}
+<a id="pics"/>
 ## Reading embedded pictures in a tag
 {{
 using ATL.AudioReaders;
@@ -120,7 +128,7 @@ foreach (string s in theReader.GetFiles())
 }
 }}
 
-{anchor:cue}
+<a id="cue"/>
 ## Reading CUE Sheet contents
 {{
 using ATL.CatalogDataReaders;
@@ -135,7 +143,7 @@ foreach(Track t in theReader.Tracks)
 }
 }}
 
-{anchor:listSupport}
+<a id="listSupport"/>
 ## Listing supported file formats
 {{
 using System;
@@ -158,7 +166,7 @@ foreach (Format f in ATL.PlaylistReaders.PlaylistReaderFactory.GetInstance().get
 filter.Remove(filter.Length - 1, 1);
 }}
 
-{anchor:logging}
+<a id="logging"/>
 ## Receiving ATL logs in your app
 
 {{
