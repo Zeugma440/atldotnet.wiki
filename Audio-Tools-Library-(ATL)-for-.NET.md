@@ -45,7 +45,9 @@ Please refer to the [Code snippets section of the Documentation](Usage-_-Code-sn
 ## What kind of data can ATL actually read ? From which formats ?
 
 * Supported audio formats and tagging standards :
+
 NB1 : Empty cells mean "not applicable for this audio format"
+
 NB2 : All metadata is read according to Unicode/UTF-8 encoding when applicable, which means any "foreign" character (japanese, chinese, cyrillic...) **will** be recognized and displayed properly
 
 
