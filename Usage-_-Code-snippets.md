@@ -1,6 +1,6 @@
 # Library usage / Code snippets
 
-[Reading an audio file (audio data & single-tag)](#base)
+[[Reading an audio file (audio data & single-tag)|base]]
 [Reading an audio file (audio data & multiple tags)](#multipleTags)
 [Reading audio data only](#audioOnly)
 [Reading embedded pictures in a tag](#embeddedPics)
@@ -9,7 +9,7 @@
 [Listing supported file formats](#listSupport)
 [Receiving ATL logs in your app](#logging)
 
-{anchor:base}
+[base]
 ## Reading an audio file (audio data & single-tag)
 {{
 using ATL.AudioReaders;
