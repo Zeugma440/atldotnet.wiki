@@ -56,27 +56,25 @@ Audio Interchange File Format | .AIF, .AIFF, .AIFC |  | yes |  | yes
 Digital Theatre System | .DTS |  |  |  | 
 Direct Stream Digital | .DSD, .DSF |  | yes |  | 
 Dolby Digital | .AC3 |  |  | yes | 
-
-
-Extended Module|.XM| | | |yes (2)|
-Free Lossless Audio Codec|.FLAC| |yes| |yes|
-Impulse Tracker|.IT| | | |yes (2)|
-Musical Instruments Digital Interface|.MID, .MIDI| | | |yes (1)|
-|Monkey's Audio|.APE|yes|yes|yes| |
-|MPEG Audio Layer|.MP1, .MP2, .MP3|yes|yes|yes| |
-|MusePack / MPEGplus|.MPC, .MP+|yes|yes|yes| |
-|Noisetracker/Soundtracker/Protracker|.MOD| | | |yes (2)|
-|OGG : Vorbis, Opus|.OGG, .OPUS| | | |yes|
-|OptimFROG|.OFR, .OFS|yes|yes|yes| |
-|Portable  Sound Format|.PSF, .PSF1, .PSF2, .MINIPSF, .MINIPSF1, .MINIPSF2, .SSF, .MINISSF, .DSF, .MINIDSF, .GSF, .MINIGSF, .QSF, .MINISQF| | | |yes|
-|ScreamTracker|.S3M| | | |yes (2)|
-|SPC700 (Super Nintendo Sound files)|.SPC| | | |yes|
-|Toms' losslesss Audio Kompressor|.TAK| | |yes| |
-|True Audio|.TTA|yes|yes|yes| |
-|TwinVQ|.VQF| | | |yes|
-|PCM (uncompressed audio)|.WAV|yes| | | |
-|WavPack|.WV| | |yes| |
-|Windows Media Audio|.WMA| | | |yes|
+Extended Module | .XM |  |  |  | yes (2)
+Free Lossless Audio Codec | .FLAC |  | yes |  | yes
+Impulse Tracker | .IT |  |  |  | yes (2)
+Musical Instruments Digital Interface | .MID, .MIDI |  |  |  | yes (1)
+Monkey's Audio | .APE | yes | yes | yes | 
+MPEG Audio Layer | .MP1, .MP2, .MP3 | yes | yes | yes | |
+MusePack / MPEGplus|.MPC, .MP+|yes|yes|yes| |
+Noisetracker/Soundtracker/Protracker|.MOD| | | |yes (2)|
+OGG : Vorbis, Opus|.OGG, .OPUS| | | |yes|
+OptimFROG|.OFR, .OFS|yes|yes|yes| |
+Portable  Sound Format|.PSF, .PSF1, .PSF2, .MINIPSF, .MINIPSF1, .MINIPSF2, .SSF, .MINISSF, .DSF, .MINIDSF, .GSF, .MINIGSF, .QSF, .MINISQF| | | |yes|
+ScreamTracker|.S3M| | | |yes (2)|
+SPC700 (Super Nintendo Sound files)|.SPC| | | |yes|
+Toms' losslesss Audio Kompressor|.TAK| | |yes| |
+True Audio|.TTA|yes|yes|yes| |
+TwinVQ|.VQF| | | |yes|
+PCM (uncompressed audio)|.WAV|yes| | | |
+WavPack|.WV| | |yes| |
+Windows Media Audio|.WMA| | | |yes|
 (1) : MIDI meta events are all written to the track's Comment field
 (2) : sample names are all written to the track's Comment field
 
