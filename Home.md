@@ -80,6 +80,7 @@ Windows Media Audio|.WMA| | | |yes|
 
 
 (1) : MIDI meta events are all written to the track's Comment field
+
 (2) : sample names are all written to the track's Comment field
 
 
