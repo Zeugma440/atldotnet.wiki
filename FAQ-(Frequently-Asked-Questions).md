@@ -31,7 +31,7 @@ You might want to read the [Usage / Code snippets](Usage-_-Code-snippets) sectio
 
 **I'm not interested in contributing to ATL and I need the XXX feature for my app. When will the XXX feature be implemented ?**
 
-You are welcome to use [the Discussions area](https://atldotnet.codeplex.com/discussions) to suggest and discuss new features.
+You are welcome to use [the Issues area](https://github.com/Zeugma440/atldotnet/issues) to suggest and discuss new features.
 
 <a id="FAQI.3"/>
 
