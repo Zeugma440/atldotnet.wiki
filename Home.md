@@ -77,8 +77,11 @@ TwinVQ|.VQF| | | |yes|
 PCM (uncompressed audio)|.WAV|yes| | | |
 WavPack|.WV| | |yes| |
 Windows Media Audio|.WMA| | | |yes|
+
+
 (1) : MIDI meta events are all written to the track's Comment field
 (2) : sample names are all written to the track's Comment field
+
 
 * Detected fields
 	* Audio data (from audio data) : Bitrate, Duration, VBR, Codec family
