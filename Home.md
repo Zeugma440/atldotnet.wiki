@@ -85,7 +85,7 @@ Windows Media Audio|.WMA| | | |yes|
 
 
 * Detected fields
-	* Audio data (from audio data) : Bitrate, Duration, VBR, Codec family
+	* Audio data (from audio data) : Bitrate, Sample rate, Duration, VBR, Codec family
 	* Metadata (from tags) : Title, Artist, Composer, Comment, Genre, Track number, Disc number, Year, Album, Rating, Embedded pictures
 
 * Supported playlists formats : ASX, B4S, FPL (experimental), M3U, M3U8, PLS, SMIL (including WPL and ZPL), XSPF
