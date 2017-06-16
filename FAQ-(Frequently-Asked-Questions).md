@@ -55,7 +55,7 @@ DummyReader and DummyTag are used whenever ATL does not know how to read data (e
 
 ATL .NET is a project I'm maintaining during my free time, with the knowledge I've acquired by personal research on C#/.NET features and digital audio. I know it's not perfect, but it reaches its primary goal, i.e. scanning thousands of tracks from my music library in a matter of seconds.
 
-Anyway, you're welcome to fork and submit any improvement, or discuss design and implementation choices on [the Discussions area](https://atldotnet.codeplex.com/discussions).
+Anyway, you're welcome to fork and submit any improvement, or discuss design and implementation choices on [the Issues area](https://github.com/Zeugma440/atldotnet/issues).
 
 
 ## Misc.
