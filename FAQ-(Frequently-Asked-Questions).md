@@ -18,6 +18,8 @@
 
 [Help ! I don't know anything about programming, I just want to read XXX data from my audio files and write it into a list](#FAQM.1)
 
+[What's on the IO branch ?](#FAQM.2)
+
 
 ## Integration
 
@@ -66,3 +68,36 @@ Anyway, you're welcome to fork and submit any improvement, or discuss design and
 
 You might be interested in using [Ethos Cataloger](https://trello.com/b/ZAzRjbXZ/ethos-cataloger), which is based on the latest version of ATL .NET. You're welcome to download it, scan your own audio files and export the results on multiple output formats.
 
+
+<a id="FAQM.2"/>
+
+**What's on the IO branch ?**
+
+The IO branch is the testing grounds for a major overhaul of the library which includes :
+
+  * Tag editing !
+  * Access to all metadata, not only fields that are mapped to hardcoded getters / setters
+  * More abstractions, less "dumb" code to be written to add a new format and/or a new metadata field
+  * Performance improvements
+  
+It is currently being tested extensively, and will be merged with the main branch once all currently supported audio formats are covered.
+
+
+What's the progress so far ?
+
+Tagging standards covered : ID3v1, ID3v2 (all versions of it)
+Audio formats covered : MP3
+
+
+Will it require changes to change the way my program invoke ATL ?
+
+AUDIO FILES
+  
+Reading an audio file by using the Track class (see Usage / Code Snippets) won't change.
+  
+However, most classes under AudioReaders package will disappear in favor of the new ##AudioDataReaders## package. Thus, if you use 
+
+
+PLAYLISTS & CUESHEETS
+
+Playlists and cuesheets classes won't change in the near future
