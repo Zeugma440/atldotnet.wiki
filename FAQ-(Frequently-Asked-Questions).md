@@ -83,19 +83,20 @@ The IO branch is the testing grounds for a major overhaul of the library which i
 It is currently being tested extensively, and will be merged with the main branch once all currently supported audio formats are covered.
 
 
-What's the progress so far ?
+*What's the progress so far ?*
 
 Tagging standards covered : ID3v1, ID3v2 (all versions of it)
+
 Audio formats covered : MP3
 
 
-Will it require changes to change the way my program invoke ATL ?
+*Will it require changes to change the way my program invoke ATL ?*
 
 AUDIO FILES
   
 Reading an audio file by using the Track class (see Usage / Code Snippets) won't change.
   
-However, most classes under AudioReaders package will disappear in favor of the new ##AudioDataReaders## package. Thus, if you use 
+However, most classes under AudioReaders package will disappear in favor of the new AudioData package.
 
 
 PLAYLISTS & CUESHEETS
