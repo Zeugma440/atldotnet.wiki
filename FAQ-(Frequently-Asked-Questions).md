@@ -85,7 +85,7 @@ It is currently being tested extensively, and will be merged with the main branc
 
 *What's the progress so far ?*
 
-Tagging standards covered : ID3v1, ID3v2 (all versions of it)
+Tagging standards covered : ID3v1, ID3v2, APE tag
 
 Audio formats covered : MP3
 
