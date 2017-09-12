@@ -87,7 +87,7 @@ It is currently being tested extensively, and will be merged with the main branc
 
 Tagging standards covered : ID3v1, ID3v2, APE tag
 
-Audio formats covered : MP3, MP4/AAC/M4A, WMA/ASF, OGG Vorbis, OPUS, FLAC, MPC/MP+, AC3, DSF/DSD, DTS
+Audio formats covered : MP3, MP4/AAC/M4A, WMA/ASF, OGG Vorbis, OPUS, FLAC, MPC/MP+, AC3, DSF/DSD, DTS, APE, MIDI, MOD, IT
 
 
 *Will it require changes to change the way my program invoke ATL ?*
