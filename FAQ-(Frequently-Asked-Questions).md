@@ -18,7 +18,7 @@
 
 [Help ! I don't know anything about programming, I just want to read XXX data from my audio files and write it into a list](#FAQM.1)
 
-[What's on the IO branch ?](#FAQM.2)
+[I have upgraded ATL from version 1.x to version 2.x, and my compiler goes mad. What happened ?](#FAQM.2)
 
 
 ## Integration
@@ -71,32 +71,10 @@ You might be interested in using [Ethos Cataloger](https://trello.com/b/ZAzRjbXZ
 
 <a id="FAQM.2"/>
 
-**What's on the IO branch ?**
+**I have upgraded ATL from version 1.x to version 2.x, and my compiler goes mad. What happened ?**
 
-The IO branch is the testing grounds for a major overhaul of the library which includes :
+ATL v2 comes with a major overhaul that invalidates the majority of ATL v1 inner classes.
 
-  * Tag editing !
-  * Access to all metadata, not only fields that are mapped to hardcoded getters / setters
-  * More abstractions, less "dumb" code to be written to add a new format and/or a new metadata field
-  * Performance improvements
-  
-It is currently being tested extensively, and will be merged with the main branch once all currently supported audio formats are covered.
+ * If you use the _Track_ class to read audio files, you only need to know that _Size_ and _LastModified_ fields have been removed, as they have nothing to do with metadata reading (the infomation was actually taken from System.IO).
 
-
-*What's the progress so far ?*
-
-All audio and tagging formats of the master branch are implemented and unit-tested; massive-scale non-regression testing is currently ongoing
-
-
-*Will it require changes to change the way my program invoke ATL ?*
-
-AUDIO FILES
-  
-Reading an audio file by using the Track class (see Usage / Code Snippets) won't change.
-  
-However, most classes under AudioReaders package will disappear in favor of the new AudioData package.
-
-
-PLAYLISTS & CUESHEETS
-
-Playlists and cuesheets classes won't change in the near future
+ * If you use internal classes such as _AudioReaders.AudioReaderFactory_ or _AudioReaders.MetaReaderFactory_, they have been all replaced by their equivalent in the new _AudioData_ package
