@@ -11,10 +11,10 @@ As a showcase, I have used ATL.NET as a cornerstone to build [Ethos Cataloger](h
 
 ## What is NOT ATL .NET ?
 
-Audio Tools Library .NET is not :
+Audio Tools Library .NET is not
+
 * a standalone application : it is a library aimed at being used by developers to build software
-* an audio file tagger : it only _reads_ data
-NB : I'm currently playing with experimental classes aimed at securely creating, editing and removing metadata (tags). It might take some time to stabilize, since altering audio files needs thorough testing
+
 * an audio music player : it gives access to various properties and metadata (see below for the comprehensive list), but does not process audio data into an audible signal
 
 
@@ -29,17 +29,24 @@ As a fellow audiophile and developer, I'm proudly extending and improving their 
 
 ## Why would I want to use ATL while TagLib is out there ?
 
-* ATL is a **fully native C# implementation**, which makes portability trivial if your app is already based on .NET or Mono frameworks
+* ATL is a __fully native C# implementation__, which makes portability trivial if your app is already based on .NET or Mono frameworks
 
-* ATL features a **flexible logging system** which allows you to catch and record audio file reading/writing incidents into your app
-  
-* ATL features **Playlists and Cuesheets readers**
+* ATL features a __flexible logging system__ which allows you to catch and record audio file reading/writing incidents into your app
 
+* ATL supports __more audio formats than TagLib, including video game audio formats (SPC, PSF)__
+
+* ATL supports __Playlists and Cuesheets__
 
 
 ## How to use it ?  Which platforms and .NET/Mono versions does ATL run on ?
 
-Please refer to the [Code snippets section of the Documentation](Usage-_-Code-snippets)
+The ATL library runs on .NET 3.0+ / Mono 2.0+
+
+ATL unit tests run on .NET 4.5+
+
+The library and its tests have been maintained on Visual Studio Express 2012 and 2015
+
+Please refer to the [Code snippets section of the Documentation](Usage-_-Code-snippets) for quick usage
 
 
 ## What kind of data can ATL actually read ? From which formats ?
@@ -48,45 +55,49 @@ Please refer to the [Code snippets section of the Documentation](Usage-_-Code-sn
 
 NB1 : Empty cells mean "not applicable for this audio format"
 
-NB2 : All metadata is read according to Unicode/UTF-8 encoding when applicable, which means any "foreign" character (japanese, chinese, cyrillic...) **will** be recognized and displayed properly
+NB2 : All metadata is read according to Unicode/UTF-8 encoding when applicable, which means any "foreign" character (japanese, chinese, cyrillic...) __will__ be recognized and displayed properly
+
+R= Read
+
+W= Write
 
 
 Audio format | Extensions | ID3v1.0-1.1 support | ID3v2.2-2.4 support | APEtag 1.0-2.0 support | Format-specific tagging support
 ---|---|---|---|---|---
-Advanced Audio Coding, Apple Lossless (ALAC) | .AAC, .MP4, .M4A | yes | yes | yes | yes
-Audio Interchange File Format | .AIF, .AIFF, .AIFC |  | yes |  | yes
+Advanced Audio Coding, Apple Lossless (ALAC) | .AAC, .MP4, .M4A | R/W | R/W | R/W | R/W
+Audio Interchange File Format | .AIF, .AIFF, .AIFC |  | R/W |  | R/W
 Digital Theatre System | .DTS |  |  |  | 
-Direct Stream Digital | .DSD, .DSF |  | yes |  | 
-Dolby Digital | .AC3 |  |  | yes | 
-Extended Module | .XM |  |  |  | yes (2)
-Free Lossless Audio Codec | .FLAC |  | yes |  | yes
-Impulse Tracker | .IT |  |  |  | yes (2)
-Musical Instruments Digital Interface | .MID, .MIDI |  |  |  | yes (1)
-Monkey's Audio | .APE | yes | yes | yes | 
-MPEG Audio Layer | .MP1, .MP2, .MP3 | yes | yes | yes | |
-MusePack / MPEGplus|.MPC, .MP+|yes|yes|yes| |
-Noisetracker/Soundtracker/Protracker|.MOD| | | |yes (2)|
-OGG : Vorbis, Opus|.OGG, .OPUS| | | |yes|
-OptimFROG|.OFR, .OFS|yes|yes|yes| |
-Portable  Sound Format|.PSF, .PSF1, .PSF2, .MINIPSF, .MINIPSF1, .MINIPSF2, .SSF, .MINISSF, .DSF, .MINIDSF, .GSF, .MINIGSF, .QSF, .MINISQF| | | |yes|
-ScreamTracker|.S3M| | | |yes (2)|
-SPC700 (Super Nintendo Sound files)|.SPC| | | |yes|
-Toms' losslesss Audio Kompressor|.TAK| | |yes| |
-True Audio|.TTA|yes|yes|yes| |
-TwinVQ|.VQF| | | |yes|
-PCM (uncompressed audio)|.WAV|yes| | | |
-WavPack|.WV| | |yes| |
-Windows Media Audio|.WMA| | | |yes|
+Direct Stream Digital | .DSD, .DSF |  | R/W |  | 
+Dolby Digital | .AC3 |  |  | R/W | 
+Extended Module | .XM |  |  |  | R (2)
+Free Lossless Audio Codec | .FLAC |  | R/W |  | R/W
+Impulse Tracker | .IT |  |  |  | R/W (2)
+Musical Instruments Digital Interface | .MID, .MIDI |  |  |  | R/W (1)
+Monkey's Audio | .APE | R/W | R/W | R/W | 
+MPEG Audio Layer | .MP1, .MP2, .MP3 | R/W | R/W | R/W | |
+MusePack / MPEGplus|.MPC, .MP+|R/W|R/W|R/W| |
+Noisetracker/Soundtracker/Protracker|.MOD| | | |R/W (2)|
+OGG : Vorbis, Opus|.OGG, .OPUS| | | |R/W|
+OptimFROG|.OFR, .OFS|R/W|R/W|R/W| |
+Portable  Sound Format|.PSF, .PSF1, .PSF2, .MINIPSF, .MINIPSF1, .MINIPSF2, .SSF, .MINISSF, .DSF, .MINIDSF, .GSF, .MINIGSF, .QSF, .MINISQF| | | |R/W|
+ScreamTracker|.S3M| | | |R/W (2)|
+SPC700 (Super Nintendo Sound files)|.SPC| | | |R/W|
+Toms' losslesss Audio Kompressor|.TAK| | |R/W| |
+True Audio|.TTA|R/W|R/W|R/W| |
+TwinVQ|.VQF| | | |R/W|
+PCM (uncompressed audio)|.WAV|R/W| | | |
+WavPack|.WV| | |R/W| |
+Windows Media Audio/Advanced Systems Format|.WMA,.ASF| | | |R/W|
 
 
-(1) : MIDI meta events are all written to the track's Comment field
+(1) : MIDI meta events appear on the track's Comment field
 
-(2) : sample names are all written to the track's Comment field
+(2) : all sample names appear on the track's Comment field. Track title only is editable.
 
 
 * Detected fields
 	* Audio data (from audio data) : Bitrate, Sample rate, Duration, VBR, Codec family
-	* Metadata (from tags) : Title, Artist, Composer, Comment, Genre, Track number, Disc number, Year, Album, Rating, Embedded pictures
+	* Metadata (from tags) : Title, Artist, Composer, Conductor, Description, Comment, Genre, Track number, Disc number, Year, Album, Rating, Publisher, Copyright, Original album, Original artist, Embedded pictures
 
 * Supported playlists formats : ASX, B4S, FPL (experimental), M3U, M3U8, PLS, SMIL (including WPL and ZPL), XSPF
 
@@ -95,9 +106,10 @@ Windows Media Audio|.WMA| | | |yes|
 
 ## What is the roadmap of ATL.NET ?
 
-* Being able to create, edit and remove metadata (tags)
-* Support for **more video game-specific music formats** (.GYM, .VGM)
-* Connectors to **other library file formats** (iTunes)
+* Better support of ID3v2 tags with multiple Comments (each having a specific comment description, which is currently not supported)
+* Compatibility with .NET Core (some emulation of System.Drawing needed here and there)
+* Support for __more video game-specific music formats__ (.GYM, .VGM)
+* Connectors to __other library file formats__ (iTunes)
 
 
 ## Does ATL.NET include code authored by other people ?
@@ -109,4 +121,3 @@ ATL.NET is based on :
 * MIDI class 1.5 by Valentin Schmidt & Michael Mlivoncic (code ported from PHP to C# and refactored)
 
 * CueSharp 0.5 by Wyatt O'Day (original C# class wrapped in CatalogDataReaders)
-
