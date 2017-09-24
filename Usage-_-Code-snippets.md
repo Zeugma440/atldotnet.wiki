@@ -1,10 +1,8 @@
 # Library usage / Code snippets
 
-[Reading an audio file (audio data & single-tag)](#base)
+[Reading an audio file (audio data & metadata)](#base)
 
-[Reading an audio file (audio data & multiple tags)](#multipleTags)
-
-[Reading audio data only](#audioOnly)
+[Reading audio data only, without parsing any metadata](#audioOnly)
 
 [Reading embedded pictures in a tag](#embeddedPics)
 
@@ -19,61 +17,11 @@
 
 <a id="base"/>
 
-## Reading an audio file (audio data & single-tag)
+## Reading an audio file (audio data & metadata)
 
 
-	using ATL.AudioReaders;
+	using ATL.AudioData;
 	using System;
-
-	/* Set options for Metadata reader behaviour - this only needs to be done once, or not at all if relying on default settings */
-
-	MetaReaderFactory.GetInstance().CrossReading = false;                            // default behaviour anyway
-
-	MetaReaderFactory.GetInstance().SetTagPriority(MetaReaderFactory.TAG_APE, 0);    // Most important tagging standard, will be exclusively read if found
-
-	MetaReaderFactory.GetInstance().SetTagPriority(MetaReaderFactory.TAG_ID3V2, 1);  // 2nd most important, will be exclusively read if no APEtag is found
-
-	MetaReaderFactory.GetInstance().SetTagPriority(MetaReaderFactory.TAG_ID3V1, 2);  // 3rd most important, will be exclusively read if no ID3v2 is found
-
-	/* end Set options */
-
-	// Load audio file information into memory
-	Track theTrack = new Track("../../Resources/01 - Title Screen.mp3");
-
-	System.Console.WriteLine(theTrack.Duration);
-	System.Console.WriteLine(theTrack.Bitrate);
-	System.Console.WriteLine(theReader.IsVBR);
-	System.Console.WriteLine(AudioReaderFactory.CF_LOSSY == theTrack.CodecFamily);
-	System.Console.WriteLine(theTrack.Title);
-	System.Console.WriteLine(theTrack.Artist);
-	System.Console.WriteLine(theTrack.Album);
-	System.Console.WriteLine(theTrack.Year);
-	System.Console.WriteLine(theTrack.TrackNumber);
-	System.Console.WriteLine(theTrack.DiscNumber);
-	System.Console.WriteLine(theTrack.Genre);
-	System.Console.WriteLine(theTrack.Comment);
-
-
-
-<a id="multipleTags"/>
-
-## Reading an audio file (audio data & multiple tags)
-
-
-	using ATL.AudioReaders;
-	using System;
-
-	/* Set options for Metadata reader behaviour - this only needs to be done once, or not at all if relying on default settings */
-
-	MetaReaderFactory.GetInstance().CrossReading = true;							 // Must be manually set, since default value is false
-
-	MetaReaderFactory.GetInstance().SetTagPriority(MetaReaderFactory.TAG_APE, 0);    // APEtag is the primary source of field information
-
-	MetaReaderFactory.GetInstance().SetTagPriority(MetaReaderFactory.TAG_ID3V1, 1);  // If value taken fom APEtag is empty, ATL looks for it in ID3v1 tag
-
-	MetaReaderFactory.GetInstance().SetTagPriority(MetaReaderFactory.TAG_ID3V2, 2);  // If value taken fom ID3v1 tag is empty, ATL looks for it in ID3v2 tag
-
-	/* end set options */
 
 	// Load audio file information into memory
 	Track theTrack = new Track("../../Resources/01 - Title Screen.mp3");
@@ -94,15 +42,16 @@
 
 <a id="audioOnly"/>
 
-## Reading audio data only
+## Reading audio data only, without parsing any metadata
 
 
-	using ATL.AudioReaders;
+	using ATL.AudioData;
 	using System;
 
-	IAudioDataReader theReader = AudioReaders.AudioReaderFactory.GetInstance().GetDataReader("../../Resources/mustang_12kHz.flac");
+	IAudioDataIO theReader = IAudioDataIO theReader = AudioDataIOFactory.GetInstance().GetDataReader("../../Resources/01 - Title Screen.mp3");
 
-	theReader.ReadFromFile("../../Resources/mustang_12kHz.flac");
+	AudioDataManager manager = new AudioDataManager(theReader);
+	manager.ReadFromFile();
 
 	System.Console.WriteLine(theReader.Duration);
 	System.Console.WriteLine(theReader.BitRate);
