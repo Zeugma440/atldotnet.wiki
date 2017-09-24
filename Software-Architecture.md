@@ -19,13 +19,13 @@ Audio files, tag, playlist and cuesheet readers are all organized the same way :
 * Various implementations stored in the "BinaryLogic" folder
 
 ### Audio files (bird's eye view without specialized classes)
-![](https://github.com/Zeugma440/atldotnet/blob/master/raw/Software%20architecture_AudioBase.png)
+![](https://github.com/Zeugma440/atldotnet/blob/master/wiki-images/Audio-general.png)
 
 ### Playlists
-![](https://github.com/Zeugma440/atldotnet/blob/master/raw/Software%20architecture_Playlists.png)
+![](https://github.com/Zeugma440/atldotnet/blob/master/wiki-images/Playlists.png)
 
 ### Catalog data
-![](https://github.com/Zeugma440/atldotnet/blob/master/raw/Software%20architecture_CatalogData.png)
+![](https://github.com/Zeugma440/atldotnet/blob/master/wiki-images/CatalogData.png)
 
 
 ### Q&A
@@ -42,7 +42,7 @@ Last but not least, ICatalogDataReader is aimed at being reused in the future as
 <a id="logging"/>
 
 ## Focus : Logging
-![](https://github.com/Zeugma440/atldotnet/blob/master/raw/Software%20architecture_Logging.png)
+![](https://github.com/Zeugma440/atldotnet/blob/master/wiki-images/Logging.png)
 
 NB : For the sake of readability, this diagram does not show methods related to synchronous / asynchronous logging
 
