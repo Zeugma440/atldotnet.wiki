@@ -155,6 +155,7 @@
 		{
 			messages.Clear();
 
+			LogDelegator.GetLocateDelegate()("file name");
 			LogDelegator.GetLogDelegate()(Log.LV_DEBUG, "test message");
 
 			System.Console.WriteLine(messages[0](0).Message);
