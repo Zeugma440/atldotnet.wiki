@@ -44,7 +44,7 @@ The ATL library runs on .NET Core 2.0+ / .NET Standard 2.0+ / .NET Framework 3.0
 
 ATL unit tests run on .NET Framework 4.5+
 
-The library and its tests have been maintained on Visual Studio Express 2012 and 2015
+The library and its tests have been maintained on Visual Studio Express 2012, 2015 and 2017 Community
 
 Please refer to the [Code snippets section of the Documentation](Usage-_-Code-snippets) for quick usage
 
