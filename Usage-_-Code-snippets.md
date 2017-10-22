@@ -44,6 +44,10 @@ Nota Bene : For much more use cases and working sample code, feel free to browse
 	System.Console.WriteLine(theTrack.DiscNumber);
 	System.Console.WriteLine(theTrack.Genre);
 	System.Console.WriteLine(theTrack.Comment);
+	foreach (KeyValuePair<string,string> field in theTrack.AdditionalFields)
+	{
+		System.Console.WriteLine("Field " + field.Key + " : value = " + field.Value);
+	}
 
 <a id="editTxt"/>
 
