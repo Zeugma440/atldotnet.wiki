@@ -6,8 +6,11 @@ _Tech stuff_
 
 _Functional_
 * Track class now allows to retrieve all embedded pictures (not just the first one)
-* Public methods to easily add, update and remove metadata with Track class
+* Public methods to easily add, update and remove metadata using the Track class
+* Public methods to easily add, update and remove embedded pictures using the Track class
 
+_Bugfixes_
+* ID3v2 : Read cleaner values from UTF-16 encoded TXXX fields
 
 __v2.0 (2017.09.24)__
 
