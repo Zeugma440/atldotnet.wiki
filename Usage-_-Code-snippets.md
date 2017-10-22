@@ -18,6 +18,8 @@
 
 [Receiving ATL logs in your app](#logging)
 
+Nota Bene : For much more use cases and working sample code, feel free to browse the ATL.test project (home of the many unit tests that ensure each commit still works as designed)
+
 
 <a id="base"/>
 
@@ -64,6 +66,24 @@
 <a id="editPic"/>
 
 ## Updating metadata (embedded pictures)
+
+	using ATL.AudioData;
+	using System;
+
+	// Load audio file information into memory
+	Track theTrack = new Track("../../Resources/01 - Title Screen.mp3");
+
+	// Delete first embedded picture (let's say it exists)
+	theTrack.EmbeddedPictures.RemoveAt(1);
+
+	// Add 'CD' embedded picture
+	TagData.PictureInfo newPicture = new TagData.PictureInfo(Commons.ImageFormat.Gif, TagData.PIC_TYPE.CD);
+	newPicture.PictureData = File.ReadAllBytes("../_Images/pic1.gif");
+	theTrack.EmbeddedPictures.Add(newPicture);
+
+	// Save modifications on the disc
+	theTrack.Save();
+
 
 <a id="audioOnly"/>
 
