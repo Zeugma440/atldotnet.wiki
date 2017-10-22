@@ -2,6 +2,10 @@
 
 [Reading an audio file (audio data & metadata)](#base)
 
+[Updating metadata (textual fields)](#editTxt)
+
+[Updating metadata (embedded pictures)](#editPic)
+
 [Reading audio data only, without parsing any metadata](#audioOnly)
 
 [Reading embedded pictures in a tag](#embeddedPics)
@@ -39,6 +43,27 @@
 	System.Console.WriteLine(theTrack.Genre);
 	System.Console.WriteLine(theTrack.Comment);
 
+<a id="editTxt"/>
+
+## Updating metadata (textual fields)
+
+	using ATL.AudioData;
+	using System;
+
+	// Load audio file information into memory
+	Track theTrack = new Track("../../Resources/01 - Title Screen.mp3");
+
+	// Modify metadata
+	theTrack.Artist = "Hey ho";
+	theTrack.Composer = "Oscar Wilde";
+
+	// Save modifications on the disc
+	theTrack.Save();
+
+
+<a id="editPic"/>
+
+## Updating metadata (embedded pictures)
 
 <a id="audioOnly"/>
 
