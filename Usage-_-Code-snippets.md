@@ -32,6 +32,7 @@ Nota Bene : For much more use cases and working sample code, feel free to browse
 	// Load audio file information into memory
 	Track theTrack = new Track("../../Resources/01 - Title Screen.mp3");
 
+	// Display classic 'supported' field
 	System.Console.WriteLine(theTrack.Duration);
 	System.Console.WriteLine(theTrack.Bitrate);
 	System.Console.WriteLine(theReader.IsVBR);
@@ -44,6 +45,8 @@ Nota Bene : For much more use cases and working sample code, feel free to browse
 	System.Console.WriteLine(theTrack.DiscNumber);
 	System.Console.WriteLine(theTrack.Genre);
 	System.Console.WriteLine(theTrack.Comment);
+
+	// Display any additional 'unsupported' fields (e.g. TXXX values in ID3v2, or any other custom tag)
 	foreach (KeyValuePair<string,string> field in theTrack.AdditionalFields)
 	{
 		System.Console.WriteLine("Field " + field.Key + " : value = " + field.Value);
