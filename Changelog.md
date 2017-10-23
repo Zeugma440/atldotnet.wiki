@@ -3,6 +3,7 @@ __v2.2 (yet to be announced)__
 _Functional_
 * Smarter detection of ID3v2 comments. Comments with description (e.g. "Catalog number") now appear as additional fields, and are persisted as TXXX fields
 
+***
 
 __v2.1 (2017.10.23)__
 
@@ -17,6 +18,8 @@ _Functional_
 
 _Bugfixes_
 * ID3v2 : Read cleaner values from UTF-16 encoded TXXX fields
+
+***
 
 __v2.0 (2017.09.24)__
 
