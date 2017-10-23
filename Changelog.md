@@ -1,4 +1,10 @@
-__v2.1 (release to be announced)__
+__v2.2 (yet to be announced)__
+
+_Functional_
+* Smarter detection of ID3v2 comments. Comments with description (e.g. "Catalog number") now appear as additional fields, and are persisted as TXXX fields
+
+
+__v2.1 (2017.10.23)__
 
 _Tech stuff_
 * No external dependency to OpenCover
