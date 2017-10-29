@@ -1,6 +1,7 @@
 __v2.2 (yet to be announced)__
 
 _Functional_
+* GYM and VGM file formats support
 * Smarter detection of ID3v2 comments. Comments with description (e.g. "Catalog number") now appear as additional fields, and are persisted as TXXX fields, except for iTunes-specific tags (iTunNORM, iTunSMPB, iTunPGAP) that need to appear inside a "Comment" field
 
 _Bugfixes_
