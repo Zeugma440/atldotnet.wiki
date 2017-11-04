@@ -1,11 +1,13 @@
 __v2.2 (yet to be announced)__
 
 _Functional_
+* ID3v2 chapters support (CTOC and CHAP frames)
 * GYM and VGM file formats support
 * Smarter detection of ID3v2 comments. Comments with description (e.g. "Catalog number") now appear as additional fields, and are persisted as TXXX fields, except for iTunes-specific tags (iTunNORM, iTunSMPB, iTunPGAP) that need to appear inside a "Comment" field
 
 _Bugfixes_
-* Fix unrecognized ID3v2.2 / ID3v2.3 fields as "standard" fields when rewriting the tag with ID3v2.4 standard (e.g. "RVA" was persisted as "TXXX RVA" instead of "RVA2")
+* ID3v2 : Fix unrecognized ID3v2.2 / ID3v2.3 fields as "standard" fields when rewriting the tag with ID3v2.4 standard (e.g. "RVA" was persisted as "TXXX RVA" instead of "RVA2")
+* ID3v2 : Fix unwanted text encoding byte in URL frames (e.g. WPUB)
 
 ***
 
