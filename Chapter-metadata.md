@@ -5,8 +5,8 @@ Centralized information about audio chapters and their various implementations.
 Standard | System | Supported fields | Specifications | Notes
 ---|---|---|---|---
 ID3v1 | None | N/A |  |
-ID3v2 | CHAP / CTOC | Start timecode, End timecode, Start frame, End Frame, Title, Subtitle + any other ID3v2 field | http://id3.org/id3v2-chapters-1.0 | Very modular
-Vorbis | CHAP / CTOC | Start timecode, title, URL | https://wiki.xiph.org/Chapter_Extension | Purely text-based, simple and efficient
+ID3v2 | CHAP / CTOC | Start timecode, End timecode, Start frame, End Frame, Title, Subtitle + any other ID3v2 field | [Link](http://id3.org/id3v2-chapters-1.0) | Very modular
+Vorbis | CHAP / CTOC | Start timecode, title, URL | [Link](https://wiki.xiph.org/Chapter_Extension) | Purely text-based, simple and efficient
 APE tag | None | N/A |  | 
 MP4 | "Quicktime" chapters | Start timecode, title | None | Text data muxed into the media stream (akin to subtitles) -> complex to read and write
 MP4 | "Nero" chapters (CHPL) | Start timecode, title | TBD | Metadata-based -> simpler to use than QT chapters |
