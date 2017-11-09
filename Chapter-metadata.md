@@ -62,4 +62,4 @@ To my knowledge, understanding of Nero chapters comes from retro-engineering, as
 
 ## Other formats
 
-As far as I know, there is no other implementation of audio chapters. I wouldn't be surprised to see Vorbis standard included informally in other standards, as it is putely text-based and portable to any tagging system without effort.
+As far as I know, there is no other implementation of audio chapters. I wouldn't be surprised to see Vorbis-like chapters included informally in other standards, as theyr are portable to any tagging system without effort.
