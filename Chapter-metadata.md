@@ -24,17 +24,17 @@ The standard is documented thoroughly at http://id3.org/id3v2-chapters-1.0
 
 Vorbis structure for chapters is very simple and efficient. It fits into "vanilla" Vorbis, as it is text-based.
 
-The idea is to use basic frames to describe chapter metadata, prefixing them with "CHAPTERXXX" (e.g. CHAPTER001NAME=Prologue)
+The idea is to use basic frames to describe chapter metadata, prefixing them with "CHAPTERnnn" (e.g. CHAPTER001NAME=Prologue)
 
 The standard is documented thoroughly at https://wiki.xiph.org/Chapter_Extension
 
 ## MP4
 
-MP4 allows two methods for describing chapters : "Nero" chapters and "Quicktime" chapters
+MP4 allows two methods for describing chapters : "Quicktime" chapters and "Nero" chapters
 
 ### Quicktime (QT) Chapters
 
-The MP4 file format being the historical grandson of the Quicktime file format, they share many things in common, including chapter formatting.
+The MP4 file format being the grandson of the Quicktime file format, they share many things in common, including chapter formatting.
 
 Contrary to ID3v2 or Vorbis implementations, QT chapters are not described into a isolated metadata field somewhere in the header of the file. They are incorporated (multiplexed, to be more precise) into the media data stream itself. They "show up" at their own start timecodes, just like subtitles would. Actually, they __do__ use the same data structure as subtitles.
 
