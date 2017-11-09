@@ -5,11 +5,11 @@ Centralized information about audio chapters and their various implementations.
 Standard | System | Supported fields | Specifications | Notes
 ---|---|---|---|---
 ID3v1 | None | N/A |  |
+APE tag | None | N/A |  | 
 ID3v2 | CHAP / CTOC | Start timecode, End timecode, Start frame, End Frame, Title, Subtitle + any other ID3v2 field | [Link](http://id3.org/id3v2-chapters-1.0) | Very modular
 Vorbis | CHAP / CTOC | Start timecode, title, URL | [Link](https://wiki.xiph.org/Chapter_Extension) | Purely text-based, simple and efficient
-APE tag | None | N/A |  | 
-MP4 | "Quicktime" chapters | Start timecode, title | None | Text data muxed into the media stream (akin to subtitles) -> complex to read and write
-MP4 | "Nero" chapters (CHPL) | Start timecode, title | TBD | Metadata-based -> simpler to use than QT chapters |
+MP4 | "Quicktime" chapters | Duration, title | [Link](https://developer.apple.com/standards/qtff-2001.pdf) - short paragraph about chapter lists | Text data muxed into the media stream (akin to subtitles) -> complex to read and write
+MP4 | "Nero" chapters (CHPL) | Start timecode, title | None | Metadata-based -> simpler to use than QT chapters |
 
 ## ID3v2
 
@@ -38,11 +38,11 @@ The MP4 file format being the historical grandson of the Quicktime file format, 
 
 Contrary to ID3v2 or Vorbis implementations, QT chapters are not described into a isolated metadata field somewhere in the header of the file. They are incorporated (multiplexed, to be more precise) into the media data stream itself. They "show up" at their own start timecodes, just like subtitles would. Actually, they __do__ use the same data structure as subtitles.
 
-That being said, parsing QT chapters requires a bit more than peeking into the #UDAT atom : 
+That being said, parsing QT chapters requires a bit more than peeking into the udta.meta atom : it requires to parse sample table information (track.mdia.minf.stbl) in order to locate "chapter samples" within the mdat atom.
 
-TBD
+_TBD when implementing_
 
-Specifications for QT chapters are scattered among hundreds of pages of the Quicktime File Format and the ISO MP4 Specification.
+Specifications for QT chapters are limited to a small paragraph in the Quicktime File Format, that explains how it works from a functional point of view : https://developer.apple.com/standards/qtff-2001.pdf
 
 ### Nero Chapters
 "Nero" chapters are an alternative to Quicktime chapters implemented by Nero software suite. It aims at providing a simpler, metadata-based chapter description akin to Vorbis chapters.
@@ -53,9 +53,12 @@ The contents of the atom is as follows
 
 Position | Size | Data
 ---|---|---
-TBD | | 
+ | | 
 
+_TBD when implementing_
+ 
 To my knowledge, understanding of Nero chapters comes from retro-engineering, as there are no official specifications.
+
 
 ## Other formats
 
