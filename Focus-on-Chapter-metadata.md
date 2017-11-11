@@ -53,6 +53,8 @@ The contents of the atom is as follows
 
 Type (1) | Data | Notes
 ---|---|---
+int32 | Atom Size | As part of standard MP4 atom header
+char[4] | Atom Name | As part of standard MP4 atom header; value is "chpl"
 byte | Version | Atom version
 int24 | Flags | Atom flags (none known so far)
 byte | Reserved | Unknown reserved byte
