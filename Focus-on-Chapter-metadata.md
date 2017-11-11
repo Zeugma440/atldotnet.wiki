@@ -47,15 +47,22 @@ Specifications for QT chapters are limited to a small paragraph in the Quicktime
 ### Nero Chapters
 "Nero" chapters are an alternative to Quicktime chapters implemented by Nero software suite. It aims at providing a simpler, metadata-based chapter description akin to Vorbis chapters.
 
-They are implemented as a specific atom located at XXXX
+They are implemented as a specific atom located at __moov.udta.chpl__
 
 The contents of the atom is as follows
 
-Position | Size | Data
+Type (1) | Data | Notes
 ---|---|---
- | | 
+byte | Version | Atom version
+int24 | Flags | Atom flags (none known so far)
+byte | Reserved | Unknown reserved byte
+int32 | Chapter count | Number of chapters
+---|---|--- Following lines are repeated for each chapter
+int64 | Chapter start time | Uses 100-nanosecond base; divide by 10 000 to get milliseconds
+byte | String data size | Size of following string data
+string | Chapter name | Uses UTF-8 encoding; size of binary data is declared on previous field
 
-_TBD when implementing_
+(1) : Big-Endian convention
  
 To my knowledge, understanding of Nero chapters comes from retro-engineering, as there are no official specifications.
 
