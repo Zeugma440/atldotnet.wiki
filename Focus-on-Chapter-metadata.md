@@ -38,9 +38,25 @@ The MP4 file format being the grandson of the Quicktime file format, they share 
 
 Contrary to ID3v2 or Vorbis implementations, QT chapters are not described into a isolated metadata field somewhere in the header of the file. They are incorporated (multiplexed, to be more precise) into the media data stream itself. They "show up" at their own start timecodes, just like subtitles would. Actually, they __do__ use the same data structure as subtitles.
 
-That being said, parsing QT chapters requires a bit more than peeking into the udta.meta atom : it requires to parse sample table information (track.mdia.minf.stbl) in order to locate "chapter samples" within the mdat atom.
+That being said, parsing QT chapters requires a bit more than peeking into the udta.meta atom :
 
-_TBD when implementing_
+1. In every audio track, look for __moov.trak.tref.chap__ (optional atom)
+2. If present, 'chap' contains as many int32 (1) as there are related text tracks that contain chapters (e.g. track 1 has a 'chap' atom containing a single int32 with the '3' value -> that means track 3 contains chapters for track 1)
+
+NB : As far as I know, if an audio track refers to multiple chapter tracks, the one containing chapter titles is the first of the list. I'm not sure about how to identify the contents of the other referred chapter tracks (that might contain chapter URLs or chapter pictures)
+
+4. Go to the referred track and make sure its handler type is 'text'
+5. Get its number of samples and their duration using __track.mdia.minf.stbl.stts__. Be aware that actual durations have to be calculated using _track_ timescale (trak.tkhd), and not _file_ timescale (moov.mvhd)
+6. Map each sample to its containing chunk using __track.mdia.minf.stbl.stsc__. Make sure to carefully read the documentation of stsc, as its way of describing data is somehow unusual.
+7. Calculate the absolute offset of each sample using __track.mdia.minf.stbl.stoc__ (chunk offset) and __track.mdia.minf.stbl.stsz__ (frame size)
+8. For each sample thus located, read its title located at the offset.
+
+Type (1) | Data | Notes
+---|---|---
+int16 | String data size | Size of following string data
+string | Chapter name | Uses UTF-8 encoding; size of binary data is declared on previous field
+
+(1) : Big-Endian convention
 
 Specifications for QT chapters are limited to a small paragraph in the Quicktime File Format, that explains how it works from a functional point of view : https://developer.apple.com/standards/qtff-2001.pdf
 
