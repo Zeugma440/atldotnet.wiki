@@ -1,4 +1,4 @@
-__v2.2 (yet to be announced)__
+__v2.2 (2017.11.18)__
 
 _Functional_
 * ID3v2 chapters support (CTOC and CHAP frames)
