@@ -1,3 +1,11 @@
+__v2.3 (TBA)__
+
+_Tech stuff_
+* Drop CueSharp library for custom, straight-to-the-point Cuesheet reader
+
+
+***
+
 __v2.2 (2017.11.18)__
 
 _Functional_
