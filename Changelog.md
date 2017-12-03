@@ -4,7 +4,7 @@ _Functional_
 * AIFx Comments support (any ANNO chunk will be converted into COMT chunk when updating the file)
 
 _Tech stuff_
-* Drop CueSharp library for custom, straight-to-the-point Cuesheet reader
+* CueSharp library dropped for custom, straight-to-the-point Cuesheet reader
 * __Settings.InternalValueSeparator__ and __Settings.DisplayValueSeparator__ are now __chars__ instead of __strings__
 
 _Bugfixes_
