@@ -3,6 +3,9 @@ __v2.3 (TBA)__
 _Tech stuff_
 * Drop CueSharp library for custom, straight-to-the-point Cuesheet reader
 
+_Bugfixes_
+* ID3v2 : Fix "Rating" field reading
+* AIFx : Fix embedded ID3v2 tag writing (should be located __after__ SSND frame, not before, which is not documented anywhere)
 
 ***
 
