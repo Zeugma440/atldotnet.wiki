@@ -6,6 +6,7 @@ _Tech stuff_
 _Bugfixes_
 * ID3v2 : Fix "Rating" field reading
 * AIFx : Fix embedded ID3v2 tag writing (should be located __after__ SSND frame, not before, which is not documented anywhere)
+* DSF : Fix embedded ID3v2 tag writing (now updates correctly file size descriptor in header)
 
 ***
 
