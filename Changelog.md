@@ -1,5 +1,8 @@
 __v2.3 (TBA)__
 
+_Functional_
+* AIFx Comments support (any ANNO chunk will be converted into COMT chunk wehn updating the file)
+
 _Tech stuff_
 * Drop CueSharp library for custom, straight-to-the-point Cuesheet reader
 
