@@ -2,6 +2,7 @@ __v2.3 (TBA)__
 
 _Functional_
 * AIFx Comments support (any ANNO chunk will be converted into COMT chunk when updating the file)
+* GYM tags now written with proper UTF-8 encoding
 
 _Tech stuff_
 * CueSharp library dropped for custom, straight-to-the-point Cuesheet reader
