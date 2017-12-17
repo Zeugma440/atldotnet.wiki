@@ -7,6 +7,7 @@ _Functional_
 
 _Tech stuff_
 * CueSharp library dropped for custom, straight-to-the-point Cuesheet reader
+* Reworked embedded image reading to reduce memory footprint
 
 _! Interface backward compatibility breakers !_
 * __Settings.InternalValueSeparator__ and __Settings.DisplayValueSeparator__ are now __chars__ instead of __strings__
