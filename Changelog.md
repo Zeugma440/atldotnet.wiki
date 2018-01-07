@@ -1,4 +1,6 @@
-__v2.3 (TBA)__
+__v2.4 (TBD)__
+
+__v2.3 (2018.01.07)__
 
 _Functional_
 * AIFx Comments support (any ANNO chunk will be converted into COMT chunk when updating the file)
