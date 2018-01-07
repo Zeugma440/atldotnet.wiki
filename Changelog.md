@@ -5,6 +5,7 @@ _Functional_
 * GYM tags now written with proper UTF-8 encoding
 * Images embedded in ID3v2 chapters can now be read and written (one image per chapter)
 * Gzipped VGM files (.VGZ extension) can now be read
+* ID3v2, APEtag, Vorbis, WMA and MP4 Ratings now fully tested, including "half-stars"
 
 _Tech stuff_
 * CueSharp library dropped for custom, straight-to-the-point Cuesheet reader
