@@ -1,7 +1,7 @@
 __v2.4 (TBD)__
 
 _Functional_
-* ID3v2 support for WAV format
+* ID3v2 support for WAV format (ID3v2 structure embedded as a RIFF chunk)
 
 _Bugfixes_
 * ID3v2 : Inserting chapters in a chapter-free file now writes a CTOC field in addition to the CHAP fields
