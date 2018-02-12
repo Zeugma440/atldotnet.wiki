@@ -8,6 +8,7 @@ _Functional_
 
 _Bugfixes_
 * ID3v2 : Inserting chapters in a chapter-free file now writes a CTOC field in addition to the CHAP fields
+* ID3v2 : Fix parsing of TXXX fields with a key but without any value (TXXX...KEY\0\0 and TXXX...KEY\0)
 
 ***
 
