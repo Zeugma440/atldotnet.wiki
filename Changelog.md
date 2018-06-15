@@ -1,4 +1,6 @@
-__v2.4 (TBD)__
+__v2.4 (2018.06.15)__
+_Technical_
+* NuGet package is now truly multi-target and supports .NET 3.0, .NET Core 2.0 and .NET Standard 2.0
 
 _Functional_
 * WAV : ID3v2 support (ID3v2 structure embedded as a RIFF chunk)
