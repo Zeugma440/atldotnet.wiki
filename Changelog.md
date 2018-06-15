@@ -1,4 +1,5 @@
 __v2.4 (2018.06.15)__
+
 _Technical_
 * NuGet package is now truly multi-target and supports .NET 3.0, .NET Core 2.0 and .NET Standard 2.0
 
