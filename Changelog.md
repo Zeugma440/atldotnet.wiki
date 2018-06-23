@@ -1,7 +1,18 @@
 __v2.5 (TBA)__
 
 ***
+__v2.4.2 (2018.06.23)__
 
+_Quickfix release_
+ID3v2 : Allow saving a field code with more than 4 characters (supported through TXXX extended fields)
+
+***
+__v2.4.1 (2018.06.18)__
+
+_Quickfix release_
+Avoid crashes when parsing a huge album or track number (>65535)
+
+***
 __v2.4 (2018.06.15)__
 
 _Technical_
