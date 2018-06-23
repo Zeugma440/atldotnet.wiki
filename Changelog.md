@@ -10,7 +10,7 @@ ID3v2 : Allow saving a field code with more than 4 characters (supported through
 __v2.4.1 (2018.06.18)__
 
 _Quickfix release_
-Avoid crashes when parsing a huge album or track number (>65535)
+All tag systems : Avoid crashes when parsing a huge album or track number (>65535)
 
 ***
 __v2.4 (2018.06.15)__
