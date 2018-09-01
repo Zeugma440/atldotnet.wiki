@@ -1,5 +1,12 @@
 __v2.5 (TBA)__
 
+_Technical_
+* `Track` can now be constructed using a Stream that contains your file's raw data. Its MIME-type has to be provided as well
+
+_Functional_
+* New attribute `double Track.DurationMs` that provides the duration of the track in milliseconds. `int Track.Duration` is maintained for retrocompatibility's sake.
+
+
 ***
 __v2.4.2 (2018.06.23)__
 
