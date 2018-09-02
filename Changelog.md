@@ -1,7 +1,7 @@
 __v2.5 (TBA)__
 
 _Technical_
-* `Track` can now be constructed using a `Stream` that contains your file's raw data. Its MIME-type has to be provided as well. This is useful when information is _already_ in memory before calling ATL, or if you want to keep control on how the resource is accessed.
+* `Track` can now be constructed using a `Stream` that contains your file's raw data. Its MIME-type or file extension has to be provided as well. This is useful when information is _already_ in memory before calling ATL, or if you want to keep control on how the resource is accessed.
 
 _Functional_
 * New attribute `double Track.DurationMs` that provides the duration of the track in milliseconds. `int Track.Duration` is maintained for retrocompatibility's sake.
