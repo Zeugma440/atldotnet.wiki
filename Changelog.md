@@ -1,3 +1,7 @@
+__v2.6 (TBA)__
+
+***
+
 __v2.5 (2018.09.02)__
 
 _Technical_
@@ -5,7 +9,6 @@ _Technical_
 
 _Functional_
 * New attribute `double Track.DurationMs` that provides the duration of the track in milliseconds. `int Track.Duration` is maintained for retrocompatibility's sake.
-
 
 ***
 __v2.4.2 (2018.06.23)__
