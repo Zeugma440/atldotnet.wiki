@@ -1,4 +1,4 @@
-__v2.5 (TBA)__
+__v2.5 (2018.09.02)__
 
 _Technical_
 * `Track` can now be constructed using a `Stream` that contains your file's raw data. Its MIME-type or file extension has to be provided as well. This is useful when information is _already_ in memory before calling ATL, or if you want to keep control on how the resource is accessed.
