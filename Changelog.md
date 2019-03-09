@@ -4,7 +4,7 @@ _Functional_
 * New attribute `ChannelsArrangement Track.ChannelsArrangement` that provides the number of channels and their arrangement (e.g. "Mono (1/0.0)", "Joint Stereo", "Center - Left - Right (3/0.0)"...)
 
 _Bugfixes_
-* A couple edge-cases fixed on Utils methods
+* A couple edge-cases fixed on Util methods
 
 ***
 
