@@ -1,4 +1,8 @@
-__v2.6 (TBA)__
+__v2.7 (TBA)__
+
+***
+
+__v2.6 (2019.03.10)__
 
 _Functional_
 * New attribute `ChannelsArrangement Track.ChannelsArrangement` that provides the number of channels and their arrangement (e.g. "Mono (1/0.0)", "Joint Stereo", "Center - Left - Right (3/0.0)"...)
