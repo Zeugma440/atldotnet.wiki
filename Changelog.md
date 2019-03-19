@@ -1,5 +1,16 @@
 __v2.7 (TBA)__
 
+_Functional_
+* New attributes `TrackTotal` and `DiscTotal` that provide the number of tracks / discs
+* New options in `Settings` class concerning Track and Disc fields formatting
+  * `UseLeadingZeroes` : If true, use leading zeroes; number of digits is aligned on TOTAL fields or 2 digits if no total field
+  * `OverrideExistingLeadingZeroesFormat` : If true, `UseLeadingZeroes` is always _applied_ regardless of the format of the original file; if false, formatting of the original file prevails
+
+_Bugfixes_
+* "Total tracks" (resp. "Total discs") fields won't disappear anymore when formatted along with the track (resp. disc) number (e.g "4/7")
+* Existing Track and Disc fields will keep their leading zeroes formatting if `Settings.OverrideExistingLeadingZeroesFormat` is set to `false` (default)
+* Embedded pictures are now actually saved in FLAC files
+
 ***
 
 __v2.6 (2019.03.10)__
