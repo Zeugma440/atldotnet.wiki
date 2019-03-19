@@ -7,7 +7,7 @@ _Functional_
   * `OverrideExistingLeadingZeroesFormat` : If true, `UseLeadingZeroes` is _always applied_ regardless of the format of the original file; if false, formatting of the original file prevails
 
 _Bugfixes_
-* "Total tracks" (resp. "Total discs") fields won't disappear anymore when formatted along with the track (resp. disc) number (e.g "4/7")
+* "Total tracks" (resp. "Total discs") fields won't disappear anymore when formatted in the same field of the track (resp. disc) number (e.g "4/7")
 * Existing Track and Disc fields will keep their leading zeroes formatting if `Settings.OverrideExistingLeadingZeroesFormat` is set to `false` (default)
 * Embedded pictures are now actually saved in FLAC files
 
