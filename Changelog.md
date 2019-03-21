@@ -14,7 +14,7 @@ _Bugfixes_
 * SPC : Fix badly formatted INTEGER or LENGTH fields when adding them to an empty file
 * SPC : Fix `tagIO_RW_SPC_Existing` unit test failing when batch-testing under Visual Studio
 * MP4 : Extended fields can now be written (e.g. `----:com.apple.iTunes:FANCYNAME`)
-* VQF, Vorbis, ID3v2 : Year attribute is now properly saved
+* VQF, Vorbis, ID3v2 : `Year` attribute is now properly saved
 
 ***
 
