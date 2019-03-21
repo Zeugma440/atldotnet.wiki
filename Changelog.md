@@ -1,4 +1,9 @@
-__v2.7 (TBA)__
+__v2.8 (TBA)__
+
+
+***
+
+__v2.7 (2019.03.21)__
 
 _Functional_
 * New attributes `TrackTotal` and `DiscTotal` that provide the number of tracks / discs
