@@ -13,7 +13,7 @@ _Functional_
 * ID3v2 : Existing padding doesn't disappear anymore when saving a tag; it evolves along the size of the tag (reduced if size increases, and the other way around)
 
 _Bugfixes_
-* "Total tracks" (resp. "Total discs") fields won't disappear anymore when formatted in the same field of the track (resp. disc) number (e.g "4/7")
+* "Total tracks" (resp. "Total discs") fields formatted in the same field of the track (resp. disc) number (e.g "4/7") won't disappear anymore when updading a file
 * Existing Track and Disc fields will keep their leading zeroes formatting if `Settings.OverrideExistingLeadingZeroesFormat` is set to `false` (default)
 * FLAC : Embedded pictures are now actually saved in FLAC files
 * SPC : Fix badly formatted INTEGER or LENGTH fields when adding them to an empty file
