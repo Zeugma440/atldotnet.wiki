@@ -9,7 +9,9 @@ _Functional_
 _Bugfixes_
 * "Total tracks" (resp. "Total discs") fields won't disappear anymore when formatted in the same field of the track (resp. disc) number (e.g "4/7")
 * Existing Track and Disc fields will keep their leading zeroes formatting if `Settings.OverrideExistingLeadingZeroesFormat` is set to `false` (default)
-* Embedded pictures are now actually saved in FLAC files
+* FLAC : Embedded pictures are now actually saved in FLAC files
+* SPC : Fix badly formatted INTEGER or LENGTH fields when adding them to an empty file
+* SPC : Fix `tagIO_RW_SPC_Existing` unit test failing when batch-testing under Visual Studio
 
 ***
 
