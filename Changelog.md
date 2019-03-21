@@ -5,6 +5,7 @@ _Functional_
 * New options in `Settings` class concerning Track and Disc fields formatting
   * `UseLeadingZeroes` : If true, use leading zeroes; number of digits is aligned on TOTAL fields or 2 digits if no total field
   * `OverrideExistingLeadingZeroesFormat` : If true, `UseLeadingZeroes` is _always applied_ regardless of the format of the original file; if false, formatting of the original file prevails
+* ID3v2 : Existing padding doesn't disappear anymore when saving a tag; it evolves along the size of the tag (reduced if size increases, and the other way around)
 
 _Bugfixes_
 * "Total tracks" (resp. "Total discs") fields won't disappear anymore when formatted in the same field of the track (resp. disc) number (e.g "4/7")
@@ -13,6 +14,7 @@ _Bugfixes_
 * SPC : Fix badly formatted INTEGER or LENGTH fields when adding them to an empty file
 * SPC : Fix `tagIO_RW_SPC_Existing` unit test failing when batch-testing under Visual Studio
 * MP4 : Extended fields can now be written (e.g. `----:com.apple.iTunes:FANCYNAME`)
+* VQF, Vorbis, ID3v2 : Year attribute is now properly saved
 
 ***
 
