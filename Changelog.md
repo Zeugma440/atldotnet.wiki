@@ -6,6 +6,7 @@ _Functional_
 
 _Bugfixes_
 * Using UTF-16 with ID3v2.4 now works properly
+* ID3v2 chapters are now properly read by the iOS Apple Podcast App and the Overcast podcast grabber
 
 ***
 
