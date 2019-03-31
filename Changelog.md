@@ -8,6 +8,9 @@ _Bugfixes_
 * Using UTF-16 with ID3v2.4 now works properly
 * ID3v2 chapters are now properly read by the iOS Apple Podcast App and the Overcast podcast grabber
 
+_! Interface backward compatibility breakers !_
+* __ChapterInfo.Url__ is now __ChapterInfo.UrlInfo__ instead of __string__
+
 ***
 
 __v2.7 (2019.03.21)__
