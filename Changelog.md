@@ -2,7 +2,7 @@ __v2.8 (TBA)__
 
 _Functional_
 * ID3v2 tags can now be written in ID3v2.3 by using `Settings.ID3v2_tagSubVersion = 3`
-* ID3v2 chapters : The optional descriptive TIT2 subframe is now always added to the CTOC frame
+* ID3v2 chapters : New `Track.ChaptersTableDescription` field to add the descriptive TIT2 subframe to the CTOC frame
 
 _Bugfixes_
 * Using UTF-16 with ID3v2.4 now works properly
