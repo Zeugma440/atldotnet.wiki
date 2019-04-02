@@ -7,6 +7,7 @@ _Functional_
 _Bugfixes_
 * Using UTF-16 with ID3v2.4 now works properly
 * ID3v2 chapters are now properly read by the iOS Apple Podcast App and the Overcast podcast grabber
+* Fix anomaly when writing more than one tag in one single `Save` operation
 
 _! Interface backward compatibility breakers !_
 * __ChapterInfo.Url__ is now __ChapterInfo.UrlInfo__ instead of __string__
