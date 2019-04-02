@@ -10,7 +10,7 @@ _Bugfixes_
 * Fix anomaly when writing more than one tag in one single `Save` operation
 
 _! Interface backward compatibility breakers !_
-* __ChapterInfo.Url__ is now __ChapterInfo.UrlInfo__ instead of __string__
+* __ChapterInfo.Url__ type is now `ChapterInfo.UrlInfo` instead of `string`
 
 ***
 
