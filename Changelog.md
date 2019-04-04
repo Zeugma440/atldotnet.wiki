@@ -1,4 +1,8 @@
-__v2.8 (TBA)__
+__v2.9 (TBA)__
+
+***
+
+__v2.8 (2019.04.04)__
 
 _Functional_
 * ID3v2 tags can now be written in ID3v2.3 standard by setting `Settings.ID3v2_tagSubVersion = 3` before saving your tag
