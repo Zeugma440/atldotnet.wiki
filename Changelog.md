@@ -25,6 +25,9 @@ _Functional_
 * New options in `Settings` class concerning Track and Disc fields formatting
   * `UseLeadingZeroes` : If true, use leading zeroes; number of digits is aligned on TOTAL fields or 2 digits if no total field
   * `OverrideExistingLeadingZeroesFormat` : If true, `UseLeadingZeroes` is _always applied_ regardless of the format of the original file; if false, formatting of the original file prevails
+
+_Technical_
+
 * ID3v2 : Existing padding doesn't disappear anymore when saving a tag; it evolves along the size of the tag (reduced if size increases, and the other way around)
 
 _Bugfixes_
