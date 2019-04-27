@@ -1,5 +1,13 @@
 __v2.9 (TBA)__
 
+_Functional_
+* New `ATL.Playlist` package that allows playlist writing
+  * Currently supported formats : M3U
+
+_Technical_
+* `Format.copyFrom` method restored
+* New `Track` constructor that allows passing a file path without the `Track` reading the file
+
 ***
 
 __v2.8 (2019.04.04)__
