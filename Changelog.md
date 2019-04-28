@@ -2,7 +2,7 @@ __v2.9 (TBA)__
 
 _Functional_
 * New `ATL.Playlist` package that allows playlist writing
-  * Currently supported formats : M3U
+  * Currently supported formats : M3U, PLS, XSPF
 
 _Technical_
 * `Format.copyFrom` method restored
