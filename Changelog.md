@@ -1,4 +1,4 @@
-__v2.9 (TBA)__
+__v2.9 (2019.04.30)__
 
 _Functional_
 * New `ATL.Playlist` package that allows playlist writing (except for FPL that will remain read-only because the Foobar2000 team won't publish any spec of their playlist format that keeps evolving - see their FAQ)
