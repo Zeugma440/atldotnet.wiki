@@ -8,6 +8,9 @@ _Technical_
 * `Format.copyFrom` method restored
 * New `Track` constructor that allows passing a file path without the `Track` reading the file
 
+_Bugfixes_
+* Tracknumbers containing the `/` or `nn/` values are now correctly handled
+
 ***
 
 __v2.8 (2019.04.04)__
