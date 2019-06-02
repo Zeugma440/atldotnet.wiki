@@ -1,5 +1,12 @@
 __v2.11 (TBA)__
 
+_Functional_
+* New `Track.Date` field to manage recording date (no date = `DateTime.MinValue`)
+
+_Technical_
+* ID3v2, VorbisComment, FLAC : Proper padding management
+* FLAC : Better performance when updating files with embedded pictures
+* WMA : Multiple picture fields are now persisted in the right zones of the file
 
 ***
 
