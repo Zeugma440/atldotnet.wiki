@@ -5,12 +5,17 @@ _Functional_
 
 _Technical_
 * ID3v2, VorbisComment, FLAC, MP4 : Padding is now properly managed
+  * Use `Settings.AddNewPadding` (default = `false`) to add padding to files that don't have it<br/>NB : Existing padding will _always_ be managed whatever the value of `Settings.AddNewPadding`
+  * Use `Settings.PaddingSize` (default = 2048) to define the default/max padding size
 * FLAC : Better performance when updating files with embedded pictures
 * Overall : Tags with a complex structure (e.g. MP4, FLAC, WMA) are buffered when written, which consumes a little more memory but speeds up the whole writing operation considerably (updated file is written on disk in one go instead of moving all bytes around for each updated section of the tag)
 * WMA : Multiple picture fields are now persisted in the right zones of the file
 
 _Bugfixes_
 * FLAC `VENDOR` field won't be added to ID3v2 tags anymore when a FLAC file is tagged with ID3v2
+
+_! Interface backward compatibility breakers !_
+* __Settings.EnablePadding__ has been renamed __Settings.AddNewPadding__
 
 ***
 
