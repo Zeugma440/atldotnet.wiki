@@ -14,7 +14,7 @@ _Technical_
 _Bugfixes_
 * FLAC `VENDOR` field won't be added to ID3v2 tags anymore when a FLAC file is tagged with ID3v2
 
-_! Breaking changes to interface !_
+_**! Breaking changes to interface !**_
 * __Settings.EnablePadding__ has been renamed __Settings.AddNewPadding__
 
 ***
@@ -61,7 +61,7 @@ _Bugfixes_
 * ID3v2 chapters are now properly read by the iOS Apple Podcast App and the Overcast podcast grabber
 * Fix anomaly when writing more than one tag in one single `Save` operation
 
-_! Interface backward compatibility breakers !_
+_**! Breaking changes to interface !**_
 * __ChapterInfo.Url__ type is now `ChapterInfo.UrlInfo` instead of `string`
 
 ***
@@ -152,7 +152,7 @@ _Tech stuff_
 * CueSharp library dropped for custom, straight-to-the-point Cuesheet reader
 * Reworked embedded image reading to reduce memory footprint
 
-_! Interface backward compatibility breakers !_
+_**! Breaking changes to interface !**_
 * __Settings.InternalValueSeparator__ and __Settings.DisplayValueSeparator__ are now __chars__ instead of __strings__
 * __TagData.PictureInfo__ and __TagData.MetaFieldInfo__ are now standalone classes -> __PictureInfo__ and __MetaFieldInfo__
 
