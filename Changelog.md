@@ -14,7 +14,7 @@ _Technical_
 _Bugfixes_
 * FLAC `VENDOR` field won't be added to ID3v2 tags anymore when a FLAC file is tagged with ID3v2
 
-_! Interface backward compatibility breakers !_
+_! Breaking changes to interface !_
 * __Settings.EnablePadding__ has been renamed __Settings.AddNewPadding__
 
 ***
