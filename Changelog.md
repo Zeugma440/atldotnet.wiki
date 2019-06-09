@@ -2,6 +2,7 @@ __v2.11 (TBA)__
 
 _Functional_
 * New `Track.Date` field to manage recording date (no date = `DateTime.MinValue`)
+* New `Track.Lyrics` field to manage both unsynchronized and synchronized Lyrics<br/>NB : so far only the ID3v2 standard (USLT/SYLT) has been implemented
 
 _Technical_
 * ID3v2, VorbisComment, FLAC, MP4 : Padding is now properly managed
