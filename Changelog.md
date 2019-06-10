@@ -1,4 +1,9 @@
-__v2.11 (TBA)__
+__v2.12 (TBA)__
+
+
+***
+
+__v2.11 (2019.06.10)__
 
 _Functional_
 * New `Track.Date` field to manage recording date (no date = `DateTime.MinValue`)
