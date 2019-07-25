@@ -1,5 +1,7 @@
 __v2.12 (TBA)__
 
+_Bugfixes_
+* Metadata on OPUS files can now be saved properly
 
 ***
 
