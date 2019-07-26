@@ -1,4 +1,9 @@
-__v2.12 (TBA)__
+__v2.13 (TBA)__
+
+
+***
+
+__v2.12 (2019.07.26)__
 
 _Bugfixes_
 * Metadata on OPUS files can now be saved properly
