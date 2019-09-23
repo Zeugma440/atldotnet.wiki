@@ -6,6 +6,7 @@ _Bugfixes_
 
 _Technical_
 * File read buffer size can be customized using `Settings.FileBufferSize`
+
 NB : Defining a buffer that is larger than the file size itself is not supported. Don't set 200MB, that will crash the app for any file smaller than that.
 
 ***
