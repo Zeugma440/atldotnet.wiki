@@ -1,5 +1,12 @@
-__v2.13 (TBA)__
+__v2.13 (2019.09.23)__
 
+_Bugfixes_
+* Duration of very short OGG files is now reported correctly
+* Files with an invalid APE tag now gracefully fail (no more stacktrace in logs)
+
+_Technical_
+* File read buffer size can be customized using `Settings.FileBufferSize`
+NB : Defining a buffer that is larger than the file size itself is not supported. Don't set 200MB, that will crash the app for any file smaller than that.
 
 ***
 
