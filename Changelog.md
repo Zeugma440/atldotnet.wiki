@@ -5,7 +5,7 @@ _Bugfixes_
 * Files with an invalid APE tag now gracefully fail (no more stacktrace in logs)
 
 _Technical_
-* File read buffer size can be customized using `Settings.FileBufferSize`
+* File I/O buffer size can be customized using `Settings.FileBufferSize`
 
 NB : Defining a buffer that is larger than the file size itself is not supported. Don't set 200MB, that will crash the app for any file smaller than that.
 
