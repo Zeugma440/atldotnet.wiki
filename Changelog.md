@@ -1,3 +1,9 @@
+__v2.14 (2019.11.24)__
+
+_Bugfixes_
+* ID3v2 : ATL gracefully fails when encountering badly formatted header frames
+
+***
 __v2.13 (2019.09.23)__
 
 _Bugfixes_
