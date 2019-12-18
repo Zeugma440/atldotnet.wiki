@@ -1,3 +1,11 @@
+__v2.15 (2019.12.18)__
+
+_Changes_
+* ID3v2 : Reads `TDRC` fields written in ID3v2.3 headers (MediaMonkey behaviour)
+* MP4/M4A : `©day` field can now store an entire date as well as a simple year
+
+***
+
 __v2.14 (2019.11.24)__
 
 _Bugfixes_
