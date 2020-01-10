@@ -1,3 +1,11 @@
+__v2.16 (2020.01.10)__
+
+_Changes_
+- Add M4B to the supported extensions (under AAC/MP4/M4A)
+- MP4/M4A : Better handling of certain files where the `stsz` atom has extra properties
+
+***
+
 __v2.15 (2019.12.18)__
 
 _Changes_
