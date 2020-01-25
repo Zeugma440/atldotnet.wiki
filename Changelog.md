@@ -1,7 +1,8 @@
 __v2.17 (TBA)__
 
-_**PLEASE NOTE THAT .NET FRAMEWORK 3.0 SUPPORT IS DROPPED.
-ATL NOW DEPENDS ON .NET FRAMEWORK 4.5**_
+_**PLEASE NOTE THAT .NET FRAMEWORK 3.0 SUPPORT IS DROPPED.**_
+
+_**ATL NOW DEPENDS ON .NET FRAMEWORK 4.5**_
 
 _New_
 - ATL can now send feedback about writing progress through `IProgress`. See [sample code](https://github.com/Zeugma440/atldotnet/wiki/3.-Usage-_-Code-snippets#progress) for more information.
