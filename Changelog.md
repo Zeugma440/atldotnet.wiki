@@ -20,6 +20,7 @@ _Fixes_
 
 _**! Breaking changes to interface !**_
 * `PictureStreamHandler`, which had been deprecated for more than one year, has been completely removed
+* `PictureInfo` constructors do not take any `ImageFormat` argument anymore. Use new `PictureInfo.fromBinaryData` static constructor to directly load binary data and auto-detect image format.
 
 ***
 
