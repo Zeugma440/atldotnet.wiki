@@ -6,6 +6,7 @@ _**ATL NOW DEPENDS ON .NET FRAMEWORK 4.5**_
 
 _New_
 - ATL can now send feedback about writing progress through `IProgress`. See [sample code](https://github.com/Zeugma440/atldotnet/wiki/3.-Usage-_-Code-snippets#progress) for more information.
+- New `Version.getVersion` method to get ATL's current version programmatically
 
 _Changes_
 - ID3v2 : Add a new `Settings.ID3v2_forceAPICEncodingToLatin1` to control the format of picture descriptions. It defaults to `true` because Latin-1 which is a pre-requisite for Windows to display images as covers.
