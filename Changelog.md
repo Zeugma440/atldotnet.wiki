@@ -18,6 +18,9 @@ _Fixes_
 - MP4/M4A : It is now possible to create Nero chapters from scratch when the file does not have any `chpl` atom
 - MP4/M4A : Nero Chapters timestamps > 10 minutes are now written properly
 
+_**! Breaking changes to interface !**_
+* `PictureStreamHandler`, which had been deprecated for more than one year, has been completely removed
+
 ***
 
 __v2.16 (2020.01.10)__
