@@ -1,5 +1,11 @@
 __v2.17 (TBA)__
 
+_New_
+- ATL can now send feedback about writing progress through `IProgress`. See sample code (TODO) for more information.
+
+_Changes_
+- ID3v2 : Add a new `Settings.ID3v2_forceAPICEncodingToLatin1` to control the format of picture descriptions. It defaults to `true` because Latin-1 which is a pre-requisite for Windows to display images as covers.
+
 _Fixes_
 - ID3v2 : Embedded pictures now appear as icons when viewing the file in Windows explorer
 - MP4/M4A : Artist field is now saved with the proper field code and is readable by 3rd part software
@@ -7,9 +13,6 @@ _Fixes_
 - MP4/M4A : It is now possible to create metadata from scratch when the file does not have any `meta` atom
 - MP4/M4A : It is now possible to create Nero chapters from scratch when the file does not have any `chpl` atom
 - MP4/M4A : Nero Chapters timestamps > 10 minutes are now written properly
-
-_Changes_
-- ID3v2 : Add a new `Settings.ID3v2_forceAPICEncodingToLatin1` to control the format of picture descriptions. It defaults to `true` because Latin-1 which is a pre-requisite for Windows to display images as covers.
 
 ***
 
