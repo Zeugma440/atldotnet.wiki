@@ -6,12 +6,12 @@ _**ATL NOW DEPENDS ON .NET FRAMEWORK 4.5**_
 
 _New_
 - ATL can now send feedback about writing progress through `IProgress`. See [sample code](https://github.com/Zeugma440/atldotnet/wiki/3.-Usage-_-Code-snippets#progress) for more information.
-- New `Version.getVersion` method to get ATL's current version programmatically
-
-_Changes_
-- ID3v2 : Add a new `Settings.ID3v2_forceAPICEncodingToLatin1` to control the format of picture descriptions. It defaults to `true` because Latin-1 which is a pre-requisite for Windows to display images as covers.
+- New `ATL.Version.getVersion` method to get ATL's current version programmatically
+- ID3v2 : New `Settings.ID3v2_forceAPICEncodingToLatin1` to control the format of picture descriptions. It defaults to `true` because Latin-1 which is a pre-requisite for Windows to display images as covers.
+- ID3v2 : New `Settings.ID3v2_forceUnsynchronization` to force unsynchronization when writing ID3v2 tags (default : off)
 
 _Fixes_
+- General : Saving a `Track` after calling `Track.Chapters.Clear` does clear all chapters
 - ID3v2 : Embedded pictures now appear as icons when viewing the file in Windows explorer
 - MP4/M4A : Artist field is now saved with the proper field code and is readable by 3rd part software
 - MP4/M4A : Prevents file corruption when writing data in certains scenarios
@@ -21,7 +21,21 @@ _Fixes_
 
 _**! Breaking changes to interface !**_
 * `PictureStreamHandler`, which had been deprecated for more than one year, has been completely removed
-* `PictureInfo` constructors do not take any `ImageFormat` argument anymore. Use new `PictureInfo.fromBinaryData` static constructor to directly load binary data and auto-detect image format.
+* `PictureInfo` constructors do not take any `ImageFormat` argument anymore. Use new `PictureInfo.fromBinaryData` static constructor to directly load binary data and auto-detect image format
+
+For instance, instead of doing this
+
+```csharp
+PictureInfo newPicture = new PictureInfo(Commons.ImageFormat.Gif, PictureInfo.PIC_TYPE.CD);
+newPicture.PictureData = System.IO.File.ReadAllBytes("E:/temp/_Images/pic1.gif");
+```
+
+you should now do this
+
+```csharp
+byte[] data = System.IO.File.ReadAllBytes("E:/temp/_Images/pic1.gif");
+PictureInfo newPicture = PictureInfo.fromBinaryData(data, PictureInfo.PIC_TYPE.CD);
+```
 
 ***
 
