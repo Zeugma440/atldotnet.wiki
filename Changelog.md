@@ -9,6 +9,7 @@ _New_
 - New `ATL.Version.getVersion` method to get ATL's current version programmatically
 - ID3v2 : New `Settings.ID3v2_forceAPICEncodingToLatin1` to control the format of picture descriptions. It defaults to `true` because Latin-1 which is a pre-requisite for Windows to display images as covers.
 - ID3v2 : New `Settings.ID3v2_forceUnsynchronization` to force unsynchronization when writing ID3v2 tags (default : off)
+- MP4/M4A : Support for unsynchronized lyrics
 
 _Fixes_
 - General : Saving a `Track` after calling `Track.Chapters.Clear` does clear all chapters
