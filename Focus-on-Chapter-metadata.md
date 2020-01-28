@@ -46,9 +46,9 @@ That being said, parsing QT chapters requires a bit more than peeking into the u
 NB : As far as I know, if an audio track refers to multiple chapter tracks, the one containing chapter titles is the first of the list. I'm not sure about how to identify the contents of the other referred chapter tracks (that might contain chapter URLs or chapter pictures)
 
 4. Go to the referred track and make sure its handler type is 'text'
-5. Get its number of samples and their duration using __trak.mdia.minf.stbl.stts__. Be aware that actual durations have to be calculated using _track_ timescale (trak.tkhd), and not _file_ timescale (moov.mvhd)
-6. Map each sample to its containing chunk using __track.mdia.minf.stbl.stsc__. Make sure to carefully read the documentation of stsc, as its way of describing data is somehow unusual.
-7. Calculate the absolute offset of each sample using __trak.mdia.minf.stbl.stco__ (chunk offset) and __trak.mdia.minf.stbl.stsz__ (frame size)
+5. Get its number of samples and their duration using __moov.trak.mdia.minf.stbl.stts__. Be aware that actual durations have to be calculated using _track_ timescale (trak.tkhd), and not _file_ timescale (moov.mvhd)
+6. Map each sample to its containing chunk using __moov.trak.mdia.minf.stbl.stsc__. Make sure to carefully read the documentation of stsc, as its way of describing data is somehow unusual.
+7. Calculate the absolute offset of each sample using __moov.trak.mdia.minf.stbl.stco__ (chunk offset) and __moov.trak.mdia.minf.stbl.stsz__ (frame size)
 8. For each sample thus located, read its title located at the offset.
 
 Type (1) | Data | Notes
