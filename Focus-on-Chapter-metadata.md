@@ -84,6 +84,8 @@ string | Chapter name | Uses UTF-8 encoding; size of binary data is declared on 
  
 To my knowledge, understanding of Nero chapters comes from retro-engineering, as there are no official specifications.
 
+NB : So far, Quicktime is the only player I know that supports Quicktime chapters only, and ignores Nero chapters.
+
 
 ## Other formats
 
