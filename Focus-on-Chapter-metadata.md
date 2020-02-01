@@ -43,7 +43,7 @@ That being said, parsing QT chapters requires a bit more than peeking into the u
 1. In every audio track, look for __moov.trak.tref.chap__ (optional atom)
 2. If present, 'chap' contains as many int32 (1) as there are related text tracks that contain chapters (e.g. track 1 has a 'chap' atom containing a single int32 with the '3' value -> that means track 3 contains chapters for track 1)
 
-NB : As far as I know, if an audio track refers to multiple chapter tracks, the one containing chapter titles is the first of the list. I'm not sure about how to identify the contents of the other referred chapter tracks (that might contain chapter URLs or chapter pictures)
+NB : As far as I know, if an audio track refers to multiple chapter tracks, the one containing chapter titles is the first of the list. I'm not sure about how to identify the contents of the other referred chapter tracks (that might contain chapter URLs, chapter pictures or chapters in other languages ?)
 
 4. Go to the referred track and make sure its handler type is 'text'
 5. Get its number of samples and their duration using __moov.trak.mdia.minf.stbl.stts__. Be aware that actual durations have to be calculated using _track_ timescale (trak.tkhd), and not _file_ timescale (moov.mvhd)
