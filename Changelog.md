@@ -23,7 +23,9 @@ _Fixes_
 - MP4/M4A : Nero Chapters timestamps > 10 minutes are now written properly
 
 _**! Breaking changes to interface !**_
-* `PictureStreamHandler`, which had been deprecated for more than one year, has been completely removed
+* Obsolete `MetaDataIO.PictureStreamHandler` field has been completely removed
+* Obsolete `Track.Rating` field has been completely removed
+* Obsolete `IPlaylistReader` and `PlaylistReaderFactory` classes have been completely removed
 * `PictureInfo` constructors do not take any `ImageFormat` argument anymore. Use new `PictureInfo.fromBinaryData` static constructor to directly load binary data and auto-detect image format
 
 For instance, instead of doing this
