@@ -1,4 +1,4 @@
-__v2.17 (TBA)__
+__v3.00 (2020/02/16)__
 
 _**PLEASE NOTE THAT .NET FRAMEWORK 3.0 SUPPORT IS DROPPED.**_
 
@@ -11,6 +11,9 @@ _New_
 - ID3v2 : New `Settings.ID3v2_forceUnsynchronization` to force unsynchronization when writing ID3v2 tags (default : off)
 - MP4/M4A : Support for unsynchronized lyrics
 - MP4/M4A : Support for non-interleaved Quicktime chapters
+  - New setting `MP4_createNeroChapters` to force writing Nero chapters to MP4/M4A files
+  - New setting `MP4_createQuicktimeChapters` to force writing Quicktime chapters to MP4/M4A files
+  - New setting `MP4_keepExistingChapters` to force keep existing chapters in MP4/M4A files, regardless of the other chapter creation options
 
 _Fixes_
 - General : Saving a `Track` after calling `Track.Chapters.Clear` does clear all chapters
