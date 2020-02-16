@@ -84,7 +84,7 @@ string | Chapter name | Uses UTF-8 encoding; size of binary data is declared on 
  
 To my knowledge, understanding of Nero chapters comes from retro-engineering, as there are no official specifications.
 
-NB : So far, Quicktime is the only player I know that supports Quicktime chapters only, and ignores Nero chapters.
+NB : Quicktime player, iTunes and the built-in iOS audiobook player support Quicktime chapters only, and ignore Nero chapters entirely.
 
 
 ## Other formats
