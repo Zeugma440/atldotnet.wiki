@@ -1,3 +1,9 @@
+__v3.01 (2020/02/17)__
+
+_Fixed_ : `Popularity` field can now be saved
+
+***
+
 __v3.00 (2020/02/16)__
 
 _**PLEASE NOTE THAT .NET FRAMEWORK 3.0 SUPPORT IS DROPPED.**_
