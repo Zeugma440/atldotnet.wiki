@@ -1,3 +1,9 @@
+__v3.02 (2020/03/19)__
+
+_Fixed_ : Unnecessary processing when reaching the end of the stream that can sometimes lead to a crash
+
+***
+
 __v3.01 (2020/02/17)__
 
 _Fixed_ : `Popularity` field can now be saved
