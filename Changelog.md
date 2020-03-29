@@ -1,3 +1,9 @@
+__v3.02 (2020/03/29)__
+
+NuGet package now includes documentation.
+
+***
+
 __v3.02 (2020/03/19)__
 
 _Fixed_ : Unnecessary processing when reaching the end of the stream that can sometimes lead to a crash
