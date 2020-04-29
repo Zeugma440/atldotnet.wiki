@@ -37,7 +37,7 @@ _Fixes_
 - General : Saving a `Track` after calling `Track.Chapters.Clear` does clear all chapters
 - General : Calling `Track.EmbeddedPictures` after setting values doesn't reset these values anymore
 - ID3v2 : Embedded pictures now appear as icons when viewing the file in Windows explorer
-- MP4/M4A : Artist field is now saved with the proper field code and is readable by 3rd part software
+- MP4/M4A : Artist field is now saved with the proper field code and is readable by 3rd party software
 - MP4/M4A : Prevents file corruption when writing data in certains scenarios
 - MP4/M4A : It is now possible to create metadata from scratch when the file does not have any `meta` atom
 - MP4/M4A : It is now possible to create Nero chapters from scratch when the file does not have any `chpl` atom
