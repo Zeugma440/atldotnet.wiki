@@ -1,3 +1,9 @@
+__v3.04.1 (2020/05/05)__
+
+WAV : Fix reading `NumSampleLoops`
+
+***
+
 __v3.04 (2020/05/05)__
 
 WAV : Support for sample metadata (including loop points)
