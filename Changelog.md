@@ -1,3 +1,9 @@
+__v3.04 (2020/05/05)__
+
+WAV : Support for sample metadata (including loop points)
+
+***
+
 __v3.03 (2020/03/29)__
 
 NuGet package now includes documentation.
