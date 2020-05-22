@@ -1,3 +1,11 @@
+__v3.05 (TBA)__
+
+- MP4/M4A : It is now possible to create metadata from scratch when the file does not have any `udta` atom
+- MP4/M4A : Properly handle padding changes
+- ID3v2 : ATL does not read nor write ID3v2 tags to MP4/M4A files anymore (was not spec-compliant anyway)
+
+***
+
 __v3.04.1 (2020/05/05)__
 
 WAV : Fix reading `NumSampleLoops`
