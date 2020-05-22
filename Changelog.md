@@ -1,4 +1,4 @@
-__v3.05 (TBA)__
+__v3.05 (2020/05/22)__
 
 - MP4/M4A : It is now possible to create metadata from scratch when the file does not have any `udta` atom
 - MP4/M4A : Properly handle padding changes
