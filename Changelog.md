@@ -1,6 +1,6 @@
 __v3.06 (2020/06/28)__
 
-- MP4/M4A : Specific tags written by Windows (e.g. rating) can be read and edited
+ - MP4/M4A : Specific tags written by Windows to the `moov.udta.Xtra` atom (e.g. rating) can be read and edited
 
 ***
 
