@@ -1,3 +1,9 @@
+__v3.06 (2020/06/28)__
+
+- MP4/M4A : Specific tags written by Windows (e.g. rating) can be read and edited
+
+***
+
 __v3.05 (2020/05/22)__
 
 - MP4/M4A : It is now possible to create metadata from scratch when the file does not have any `udta` atom
