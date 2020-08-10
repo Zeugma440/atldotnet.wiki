@@ -1,3 +1,10 @@
+__v3.07 (2020/08/10)__
+
+ - Fixed : TAK does not accept ID3v2 tagging anymore
+ - Changed : When writing to an empty file, if none of the allowed metadata formats is compatible with the target file, the library falls back to the first supported metadata format of the target file
+
+***
+
 __v3.06 (2020/06/28)__
 
  - MP4/M4A : Specific tags written by Windows to the `moov.udta.Xtra` atom (e.g. rating) can be read and edited
