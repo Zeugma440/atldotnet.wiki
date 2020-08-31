@@ -1,3 +1,9 @@
+__v3.08 (2020/08/31)__
+
+Fixed : ID3v2 now handles user-defined WXXX values properly
+
+***
+
 __v3.07 (2020/08/10)__
 
  - Fixed : TAK does not accept ID3v2 tagging anymore
