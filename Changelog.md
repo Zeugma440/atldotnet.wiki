@@ -1,3 +1,9 @@
+__v3.09 (2020/09/06)__
+
+MP4/M4A : Fix writing Quicktime chapter data for track durations > 1:30
+
+***
+
 __v3.08 (2020/08/31)__
 
 Fixed : ID3v2 now handles user-defined WXXX values properly
