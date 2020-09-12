@@ -1,3 +1,14 @@
+__v3.10 (2020/09/12)__
+
+_New_
+- Support for Audible files (AAX & AA)
+- Support for "Publishing date" metadata
+
+_Fixed_
+- WAV : Fix performance issue when encountering non-text fields (e.g. `NITR`) in the LIST/INFO structure
+
+***
+
 __v3.09 (2020/09/06)__
 
 MP4/M4A : Fix writing Quicktime chapter data for track durations > 1:30
