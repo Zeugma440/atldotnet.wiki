@@ -1,3 +1,9 @@
+__v3.11 (2020/09/19)__
+
+Prevent crash when calling the library from multiple threads simultaneously
+
+***
+
 __v3.10 (2020/09/12)__
 
 _New_
