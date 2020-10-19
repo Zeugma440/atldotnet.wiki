@@ -1,3 +1,9 @@
+__v3.12 (2020/10/19)__
+
+New `Settings.ForceDiskIO` option to force using disk I/O for tag editing, resulting in higher disk usage, but lower RAM usage.
+
+***
+
 __v3.11 (2020/09/19)__
 
 Prevent crash when calling the library from multiple threads simultaneously
