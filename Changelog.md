@@ -1,3 +1,17 @@
+__v3.13 (2020/10/27)__
+
+_Documentation_
+Public classes are better documented (more inline doc should appear when coding)
+
+_Fixed_
+Fix a few specific crashes with WAV files (thanks to @skolmer)
+
+_Technical_
+ - RAM usage is optimized when updating large files
+ - ID3v2  / specs compliance: Unused offsets are now properly neutralized
+
+***
+
 __v3.12 (2020/10/19)__
 
 New `Settings.ForceDiskIO` option to force using disk I/O for tag editing, resulting in higher disk usage, but lower RAM usage.
