@@ -11,7 +11,7 @@ Fix a few specific crashes with WAV files (thanks to @skolmer)
 _Technical_
 
  - RAM usage is optimized when updating large files
- - ID3v2  / specs compliance: Unused offsets are now properly neutralized
+ - ID3v2  / specs compliance: Unused chapter offsets are now properly neutralized
 
 ***
 
