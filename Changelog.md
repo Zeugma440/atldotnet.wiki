@@ -1,3 +1,31 @@
+__v3.14 (2020/11/22)__
+
+_New_
+- New `Settings.MP4_readChaptersExclusive` setting to have more control over which kind of chapters is read from the file (Quicktime or Nero).<br/>Default is the usual behaviour where ATL reads any of the two, and ends up with Nero chapters when both are present.
+
+_Changed_
+- Every chapter starts at the end of the one before it, whatever value is given to `EndTime`.
+
+That allows to quickly write chapter addition code by only giving `StartTime` and `Title`, e.g.
+```
+theTrack.Chapters.Add(new ChapterInfo(0, "Prologue: Mei"));
+theTrack.Chapters.Add(new ChapterInfo(790 * 1000, "Chapter One: Bobbie"));
+theTrack.Chapters.Add(new ChapterInfo(2214 * 1000, "Chapter Three: Prax"));
+```
+
+=> Creating non-chaptered "gaps" between your chapters is not possible anymore.
+
+_Fixed_
+
+ - MP4/M4A : `shwm`, `hdvd`, `©mvc` and `©mvi` fields are now properly written as integers
+ - MP4/M4A : Fix integer "class 21" values being written and read as 8-byte ints only (now handles dynamically 8/16/24/32-bit integers)
+ - MP4/M4A : Fix certain cases when the library couldn't properly detect the `stco`/`co64` atoms
+ - MP4/M4A : Fix writing truncated Quicktime chapter titles when they contain non-western characters
+ - MP4/M4A : Fix Quicktime chapters not being written properly (regression from v3.13)
+ - WAV : Fix certain `LIST INFO` metadata (e.g. title and comments) not appearing when read by Windows
+
+***
+
 __v3.13 (2020/10/27)__
 
 _Documentation_
