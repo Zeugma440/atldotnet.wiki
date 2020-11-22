@@ -1,7 +1,7 @@
 __v3.14 (2020/11/22)__
 
 _New_
-- New `Settings.MP4_readChaptersExclusive` setting to have more control over which kind of chapters is read from the file (Quicktime or Nero).<br/>Default is the usual behaviour where ATL reads any of the two, and ends up with Nero chapters when both are present.
+- MP4/M4A : New `Settings.MP4_readChaptersExclusive` setting to have more control over which kind of chapters is read from the file (Quicktime or Nero).<br/>Default is the usual behaviour where ATL reads any of the two, and ends up with Nero chapters when both are present.
 
 _Changed_
 - Every chapter starts at the end of the one before it, whatever value is given to `EndTime`.
