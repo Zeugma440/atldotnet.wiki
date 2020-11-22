@@ -18,7 +18,7 @@ theTrack.Chapters.Add(new ChapterInfo(2214 * 1000, "Chapter Three: Prax"));
 _Fixed_
 
  - MP4/M4A : `shwm`, `hdvd`, `©mvc` and `©mvi` fields are now properly written as integers
- - MP4/M4A : Fix integer "class 21" values being written and read as 8-byte ints only (now handles dynamically 8/16/24/32-bit integers)
+ - MP4/M4A : Fix integer "class 21" values being written and read as 8-bit ints only (now handles dynamically 8/16/24/32-bit integers)
  - MP4/M4A : Fix certain cases when the library couldn't properly detect the `stco`/`co64` atoms
  - MP4/M4A : Fix writing truncated Quicktime chapter titles when they contain non-western characters
  - MP4/M4A : Fix Quicktime chapters not being written properly (regression from v3.13)
