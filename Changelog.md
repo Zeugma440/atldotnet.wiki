@@ -1,3 +1,11 @@
+__v3.15 (2020/12/04)__
+
+New fields available
+- `Track.AudioFormat` : format of the audio data
+- `Track.MetadataFormats` : list of the formats of available metadata. The list is empty when the file is untagged.
+
+***
+
 __v3.14 (2020/11/22)__
 
 _New_
