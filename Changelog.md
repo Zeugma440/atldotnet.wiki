@@ -1,15 +1,18 @@
-__v3.16 (TBD)__
+__v3.16 (2021/01/14)__
 
 _New_
-- `Track.Save` and `Track.Remove` now return a boolean : `true` if the operation succeeds; `false` if it doesn't
+
+`Track.Save` and `Track.Remove` now return a boolean : `true` if the operation succeeds; `false` if it doesn't
 
 _Changed_
-- Changed behaviour : when editing a file solely tagged with ID3v1, the library enriches it with the tagging format defined in `Settings.DefaultTagsWhenNoMetadata`
+
+Changed behaviour : when editing a file solely tagged with ID3v1, the library enriches it with the tagging format defined in `Settings.DefaultTagsWhenNoMetadata`
 
 **Warning :** If your app has to keep ID3v1 tags alone when editing them (old behaviour), you'll have to set `Settings.EnrichID3v1` to `false` before calling `Track.Save`
 
 _Fixed_
-- WAV : Editing files containing a non-standard IXML tag with a tree data structure now works properly
+
+WAV : Editing files containing a non-standard IXML tag with a tree data structure now works properly
 
 
 ***
