@@ -1,3 +1,21 @@
+__v3.17 (2021/01/27)__
+
+_New_
+
+Support for Apple Core Audio (CAF) files
+
+_Fixed_
+
+ID3v2 : fix writing URL link frames with the ID3v2.3 format
+
+**Warning :** If your app relies on `Format.ID` or hardcoded constants to identify audio formats (e.g. WAV, MP3, OGG...), be advised the IDs of the formats produced by `AudioDataIOFactory.getFormats` and its sister methods have changed (previous value * 1000).
+
+The values of the `CID_xxx` public constants of `AudioDataIOFactory` have also changed accordingly. Consider reviewing your code if your have hardcoded these values instead of referring to the constants themselves.
+
+The rationale for that is to be able to create stable sub-format IDs to properly tag containers like CAF files that package other audio formats.
+Every "major" format is now a multiple of 1000, and thus has the freedom to create up to 1000 sub-format IDs depending on what is contained inside the parsed file.
+
+
 __v3.16 (2021/01/14)__
 
 _New_
