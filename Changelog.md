@@ -1,3 +1,13 @@
+__v3.18 (2021/02/08)__
+
+_New_
+- ID3v2 : Automatically detect size descriptor format of the chapter `CTOC` frame (plain integer or synch-safe integer; both are actually used)
+
+_Fixed_
+- ID3v2.3 : Comment content description is now written with a BOM, as per specs
+
+***
+
 __v3.17 (2021/01/27)__
 
 _New_
@@ -15,6 +25,7 @@ The values of the `CID_xxx` public constants of `AudioDataIOFactory` have also c
 The rationale for that is to be able to create stable sub-format IDs to properly tag containers like CAF files that package other audio formats.
 Every "major" format is now a multiple of 1000, and thus has the freedom to create up to 1000 sub-format IDs depending on what is contained inside the parsed file.
 
+***
 
 __v3.16 (2021/01/14)__
 
