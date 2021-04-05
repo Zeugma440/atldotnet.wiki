@@ -1,3 +1,16 @@
+__v3.19 (2021/04/05)__
+
+_Fixed_
+- Vorbis-tag : Fields with multiple values are now properly detected
+
+e.g. `ARTIST=aaa  ARTIST=bbb` will be displayed as `aaa;bbb` when `Settings.DisplayValueSeparator` is `;` (customizable)
+
+- Vorbis-tag : The `Artist` field is now saved as a multiple value tag, using `Settings.DisplayValueSeparator` as separator
+
+e.g. `aaa;bbb` will be saved as `ARTIST=aaa  ARTIST=bbb` when `Settings.DisplayValueSeparator` is `;` (customizable)
+
+***
+
 __v3.18 (2021/02/08)__
 
 _New_
