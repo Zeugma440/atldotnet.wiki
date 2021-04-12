@@ -1,3 +1,14 @@
+__v3.20 (2021/04/12)__
+
+_New_
+
+New `Track.TechnicalInformation` field that contains low-level information about the file. For this release, `TechnicalInformation` contains the offset and size of the audio data chunk (useful when you want to find the part of an audio file that does _not_ change when editing metadata).
+
+_Changed_
+
+`Track` : All setters for physical properties are now `internal` for clarity's sake, as ATL cannot be used to alter sample rates, bitrates and other non-meta info that is published by `Track`.
+
+
 __v3.19 (2021/04/05)__
 
 _Fixed_
