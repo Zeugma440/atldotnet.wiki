@@ -2,7 +2,7 @@ __v3.21 (2021/05/26)__
 
 _Fixed_
 - MPEG : Better detection of actual frame headers
-- MP4 : Fix crash when opening a `Track` with a stream instead of a file path
+- MP4 : Fix crash when instanciating a `Track` using a `MemoryStream`
 - ID3v2 : Handle exotic track/track total separators without crashing (e.g. trackNum`//`trackTotal)
 
 ***
