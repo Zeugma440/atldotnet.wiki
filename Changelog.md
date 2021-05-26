@@ -1,3 +1,12 @@
+__v3.21 (2021/05/26)__
+
+_Fixed_
+- MPEG : Better detection of actual frame headers
+- MP4 : Fix crash when opening a `Track` with a stream instead of a file path
+- ID3v2 : Handle exotic track/track total separators without crashing (e.g. trackNum`//`trackTotal)
+
+***
+
 __v3.20 (2021/04/12)__
 
 _New_
@@ -8,6 +17,7 @@ _Changed_
 
 `Track` : All setters for physical properties are now `internal` for clarity's sake, as ATL cannot be used to alter sample rates, bitrates and other non-meta info that is published by `Track`.
 
+***
 
 __v3.19 (2021/04/05)__
 
