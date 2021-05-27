@@ -1,3 +1,9 @@
+Counting from v3.22, the [Github releases page](https://github.com/Zeugma440/atldotnet/releases) will become the reference changelog.
+
+The present page will be kept online for archive purposes.
+
+***
+
 __v3.21 (2021/05/26)__
 
 _Fixed_
