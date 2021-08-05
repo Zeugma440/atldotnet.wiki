@@ -6,17 +6,17 @@ Standard | Marker | Supported fields | Specifications | Notes
 ---|---|---|---|---
 ID3v1 | None | N/A |  |
 APE tag | None | N/A |  | 
-ID3v2 | CHAP / CTOC | Start timecode, End timecode, Start frame, End Frame, Title, Subtitle + any other ID3v2 field | [Link](http://id3.org/id3v2-chapters-1.0) | Very modular
-Vorbis | CHAPTERnnnXXX | Start timecode, title, URL | [Link](https://wiki.xiph.org/Chapter_Extension) | Purely text-based, simple and efficient
+ID3v2 | CHAP / CTOC | Start timestamp, End timestamp, Start frame, End Frame, Title, Subtitle + any other ID3v2 field | [Link](http://id3.org/id3v2-chapters-1.0) | Very modular
+Vorbis | CHAPTERnnnXXX | Start timestamp, title, URL | [Link](https://wiki.xiph.org/Chapter_Extension) | Purely text-based, simple and efficient
 MP4 | "Quicktime" chapters | Duration, title | [Link](https://developer.apple.com/standards/qtff-2001.pdf) - short paragraph about chapter lists | Text data muxed into the media stream (akin to subtitles) -> complex to read and write
-MP4 | "Nero" chapters (CHPL) | Start timecode, title | None | Metadata-based -> simpler to use than QT chapters |
+MP4 | "Nero" chapters (CHPL) | Start timestamp, title | None | Metadata-based -> simpler to use than QT chapters |
 
 ## ID3v2
 
 ID3v2 chapters structure is organized around the __CTOC__ (table of contents) and __CHAP__ (chapter) fields
 
 * CTOC basically lists all chapters, giving them an order. CTOC frames can be nested in one another, making it possible to even describe a tree structure
-* CHAP describes a chapter : title, subtitle, starting and ending frame / timecodes... The format allows the use of any ID3v2 field to describe a chapter, which makes it _very_ flexible.
+* CHAP describes a chapter : title, subtitle, starting and ending frame / timestamps... The format allows the use of any ID3v2 field to describe a chapter, which makes it _very_ flexible.
 
 The standard is documented thoroughly at http://id3.org/id3v2-chapters-1.0
 
@@ -36,7 +36,7 @@ MP4 allows two methods for describing chapters : "Quicktime" chapters and "Nero"
 
 The MP4 file format being the grandson of the Quicktime file format, they share many things in common, including chapter formatting.
 
-Contrary to ID3v2 or Vorbis implementations, QT chapters are not described into a isolated metadata field somewhere in the header of the file. They are incorporated (multiplexed, to be more precise) into the media data stream itself. They "show up" at their own start timecodes, just like subtitles would. Actually, they __do__ use the same data structure as subtitles.
+Contrary to ID3v2 or Vorbis implementations, QT chapters are not described into a isolated metadata field somewhere in the header of the file. They are incorporated (multiplexed, to be more precise) into the media data stream itself. They "show up" at their own start timestamps, just like subtitles would. Actually, they __do__ use the same data structure as subtitles.
 
 That being said, parsing QT chapters requires a bit more than peeking into the udta.meta atom :
 
