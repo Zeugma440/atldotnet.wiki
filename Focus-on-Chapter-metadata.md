@@ -84,7 +84,8 @@ string | Chapter name | Uses UTF-8 encoding; size of binary data is declared on 
  
 To my knowledge, understanding of Nero chapters comes from retro-engineering, as there are no official specifications.
 
-NB : Quicktime player, iTunes and the built-in iOS audiobook player support Quicktime chapters only, and ignore Nero chapters entirely.
+NB1 : Quicktime player, iTunes and the built-in iOS audiobook player support Quicktime chapters only, and ignore Nero chapters entirely.
+NB2 : Some players such as VLC seem to fail reading Nero chapters properly when there are more than 255 of them, for instance on (very) long audiobooks. As the Nero structure actually allows for any number of chapters to be written, I'm unsure if this is a bug or a part of the Nero standard I'm unaware of...
 
 
 ## Other formats
