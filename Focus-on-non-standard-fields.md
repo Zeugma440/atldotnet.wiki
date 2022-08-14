@@ -14,7 +14,7 @@ A given field is considered "non standard" when :
 
 ### ID3v2
 
-When multiple non-standard fields are using the `TXXX` field code, `AdditionalFields` alters the names : instead of providing `TXXX` as the field key, it provides `TXXX` `:` `<name>`
+When multiple non-standard fields are using the `TXXX` field code, `AdditionalFields` provides `TXXX` `:` `<name>` as field keys instead of just `TXXX`
 
 
 # How does ATL handle them at write time ?
