@@ -10,6 +10,12 @@ A given field is considered "non standard" when :
 * If they are mapped to a standard ATL field, they will appear as such (e.g. MP4 where `----:com.apple.iTunes:CONDUCTOR` which is mapped as `IMetaData.Conductor`;
 * If not, they will appear as a key-value pair inside `AdditionalFields`.
 
+## Specifics
+
+### ID3v2
+
+When multiple non-standard fields are using the `TXXX` field code, `AdditionalFields` alters the names : instead of providing `TXXX` as the field key, it provides `TXXX` `:` `<name>`
+
 
 # How does ATL handle them at write time ?
 
@@ -29,7 +35,7 @@ For any given input field with `<name>` and `<value>` stored into `AdditionalFie
 
 Any field that is outside predefined standards will be converted into a `TXXX` field, using the following convention :
 * Code : `TXXX`
-* Value : `<name>` `\0` `<value>`
+* Value : `<name>` `\0` `<value>` (where, according to specs, `<name>` is the _Description_ and `<value>` is the _Value_)
 
 ### MP4
 
