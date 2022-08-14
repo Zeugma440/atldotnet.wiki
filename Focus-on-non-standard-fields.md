@@ -1,0 +1,41 @@
+# What are non-standard fields ?
+
+A given field is considered "non standard" when :
+- The metadata container specification has **a finite set of standard fields** (e.g. ID3v2) and the field you're trying to write is not among them
+- The metadata container specification has **rules for field names** (e.g. MP4 where field codes shouldn't be longer than 4 characters) and the field you're trying to write doesn't follow these rules
+
+# How does ATL handle them at read-time ?
+
+* If they are mapped to a standard ATL field, they will appear as such (e.g. MP4's `----:com.apple.iTunes:CONDUCTOR` which is mapped as `IMetaData.Conductor`
+* If not, they will appear as a key-value pair inside `AdditionalFields`
+
+
+# How does ATL handle them at write-time ?
+
+## General rule
+
+When the field is mapped to a standard ATL field, it will be handled by the library. No extra processing is required.
+
+When the metadata container has a "wildcard" field type that can host custom fields (e.g. `TXXX` for ID3v2.4), ATL will use it to write non-standard fields.
+
+If not, the field will be ignored and a warning message will be logged to [the ATL logger](https://github.com/Zeugma440/atldotnet/wiki/2.-Software-Architecture#focus--logging).
+
+## Specifics
+
+For any given input field with `<name>` and `<value>`
+
+### ID3v2
+
+Any field that is outside predefined standards will be converted into a `WXXX` field, using the following convention :
+* Code : `WXXX`
+* Value : `<name>` `\0` `<value>`
+
+### MP4
+
+### AIFF
+
+Any field with a `<name>` longer than 4 characters will be ignored.
+
+### TwinVQ
+
+Any field with a `<name>` longer than 4 characters will be ignored.
