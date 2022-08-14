@@ -6,7 +6,7 @@ A given field is considered "non standard" when :
 
 # How does ATL handle them at read-time ?
 
-* If they are mapped to a standard ATL field, they will appear as such (e.g. MP4's `----:com.apple.iTunes:CONDUCTOR` which is mapped as `IMetaData.Conductor`;
+* If they are mapped to a standard ATL field, they will appear as such (e.g. MP4 where `----:com.apple.iTunes:CONDUCTOR` which is mapped as `IMetaData.Conductor`;
 * If not, they will appear as a key-value pair inside `AdditionalFields`.
 
 
@@ -27,14 +27,22 @@ For any given input field with `<name>` and `<value>` stored into `AdditionalFie
 ### ID3v2
 
 Any field that is outside predefined standards will be converted into a `WXXX` field, using the following convention :
-* Code : `WXXX`
+* Code : `TXXX`
 * Value : `<name>` `\0` `<value>`
 
+
 ### MP4
+
+* If `<name>` starts with `WM/`, the field is part of the specific Microsoft `Xtra` atom and will be written there;
+* If `<name>` is longer than 4 characters, ATL will try to create the field a `----` custom field. To do that, `<name>` **must** contain a namespace. You'll have to provide it by formatting `<name>` in two possible ways :
+  * `----` `:` `namespace` `:` `field name`
+  * `namespace` `:` `field name`
+
 
 ### AIFF
 
 Any field with a `<name>` longer than 4 characters will be ignored.
+
 
 ### TwinVQ
 
