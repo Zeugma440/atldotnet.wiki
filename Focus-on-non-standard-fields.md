@@ -4,13 +4,14 @@ A given field is considered "non standard" when :
 - The metadata container specification has **a finite set of standard fields** (e.g. ID3v2) and the field you're trying to write is not among them
 - The metadata container specification has **rules for field names** (e.g. MP4 where field codes shouldn't be longer than 4 characters) and the field you're trying to write doesn't follow these rules
 
-# How does ATL handle them at read-time ?
+
+# How does ATL handle them at read time ?
 
 * If they are mapped to a standard ATL field, they will appear as such (e.g. MP4 where `----:com.apple.iTunes:CONDUCTOR` which is mapped as `IMetaData.Conductor`;
 * If not, they will appear as a key-value pair inside `AdditionalFields`.
 
 
-# How does ATL handle them at write-time ?
+# How does ATL handle them at write time ?
 
 ## General rule
 
@@ -29,7 +30,6 @@ For any given input field with `<name>` and `<value>` stored into `AdditionalFie
 Any field that is outside predefined standards will be converted into a `TXXX` field, using the following convention :
 * Code : `TXXX`
 * Value : `<name>` `\0` `<value>`
-
 
 ### MP4
 
