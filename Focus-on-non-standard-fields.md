@@ -6,8 +6,8 @@ A given field is considered "non standard" when :
 
 # How does ATL handle them at read-time ?
 
-* If they are mapped to a standard ATL field, they will appear as such (e.g. MP4's `----:com.apple.iTunes:CONDUCTOR` which is mapped as `IMetaData.Conductor`
-* If not, they will appear as a key-value pair inside `AdditionalFields`
+* If they are mapped to a standard ATL field, they will appear as such (e.g. MP4's `----:com.apple.iTunes:CONDUCTOR` which is mapped as `IMetaData.Conductor`;
+* If not, they will appear as a key-value pair inside `AdditionalFields`.
 
 
 # How does ATL handle them at write-time ?
@@ -22,7 +22,7 @@ If not, the field will be ignored and a warning message will be logged to [the A
 
 ## Specifics
 
-For any given input field with `<name>` and `<value>`
+For any given input field with `<name>` and `<value>` stored into `AdditionalFields` for writing :
 
 ### ID3v2
 
