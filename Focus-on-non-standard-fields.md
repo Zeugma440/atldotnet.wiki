@@ -19,6 +19,12 @@ Non-standard fields persisted using the `TXXX` field code appear with their actu
 Using specifications vocabulary, `AdditionalFields`'s key contains the _Description_ and `AdditionalFields`'s value contains the _Value_.
 
 
+### MP4/M4A/M4B
+
+Non-standard fields persisted using the `----` field code appear prepended with `----` inside `AdditionalFields` (e.g. if you saved `<name>=my.namespace:MY_CUSTOM_FIELD`, the corresponding `AdditionalFields` key will read `----:my.namespace:MY_CUSTOM_FIELD`)
+
+
+
 # How does ATL handle them at write time ?
 
 ## General rule
@@ -39,7 +45,7 @@ Any field that is outside predefined standards is converted into a `TXXX` field,
 * Code : `TXXX`
 * Value : `<name>` `\0` `<value>` (where, according to specs, `<name>` is the _Description_ and `<value>` is the _Value_)
 
-### MP4
+### MP4/M4A/M4B
 
 * If `<name>` starts with `WM/`, the field is part of the specific Microsoft `Xtra` atom and is written there;
 * If `<name>` is longer than 4 characters, ATL tries to create the field a `----` custom field. To do that, `<name>` **must** contain a namespace. You must provide it by formatting `<name>` in two possible ways :
