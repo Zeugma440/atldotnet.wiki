@@ -51,6 +51,7 @@ Any field that is outside predefined standards is converted into a `TXXX` field,
 * If `<name>` is longer than 4 characters, ATL tries to create the field a `----` custom field. To do that, `<name>` **must** contain a namespace. You must provide it by formatting `<name>` in two possible ways :
   * `----` `:` `namespace` `:` `field name`
   * `namespace` `:` `field name`
+* If no namespace is provided, the field is ignored
 
 
 ### AIFF
