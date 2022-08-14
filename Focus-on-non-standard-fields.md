@@ -26,7 +26,7 @@ For any given input field with `<name>` and `<value>` stored into `AdditionalFie
 
 ### ID3v2
 
-Any field that is outside predefined standards will be converted into a `WXXX` field, using the following convention :
+Any field that is outside predefined standards will be converted into a `TXXX` field, using the following convention :
 * Code : `TXXX`
 * Value : `<name>` `\0` `<value>`
 
