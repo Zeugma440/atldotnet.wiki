@@ -19,7 +19,7 @@ Non-standard fields persisted using the `TXXX` ("User-defined information frame"
 Using specifications vocabulary, `AdditionalFields`'s key contains the _Description_ and `AdditionalFields`'s value contains the _Value_.
 
 
-### ID3v2 / GEOB
+### ID3v2 / GEOB (v4.12+)
 
 Non-standard fields persisted using the `GEOB` ("Encapsulated object") field code appear inside `AdditionalFields` with a key comprised of their content description prepended with `GEOB.`.
 
@@ -55,14 +55,14 @@ Any field that is outside predefined standards is converted into a `TXXX` field,
 * ID : `TXXX`
 * Value : `<name>` `\0` `<value>` (where, according to specs, `<name>` is the _Description_ and `<value>` is the _Value_)
 
-### ID3v2 / GEOB
+### ID3v2 / GEOB (v4.12+)
 
 Any field that is provided with a key in the form of `GEOB.<something>` is converted into a `GEOB` field, using the following convention :
 * ID : `GEOB`
 * Text encoding : ISO-8859-1 (hardcoded for now)
 * MIME type : application/octet-stream (hardcoded for now)
 * Filename : empty (no value; hardcoded for now)
-* Content description : `<name>`
+* Content description : `<something>` (NB : `<name>` has the form `GEOB.<something>`)
 * Encapsulated object: `<value>`
 
 
