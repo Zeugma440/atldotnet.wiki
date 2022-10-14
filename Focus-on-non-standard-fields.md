@@ -12,14 +12,23 @@ A given field is considered "non standard" when :
 
 ## Specifics
 
-### ID3v2
+### ID3v2 / TXXX
 
-Non-standard fields persisted using the `TXXX` field code appear with their actual field name inside `AdditionalFields`.
+Non-standard fields persisted using the `TXXX` ("User-defined information frame") field code appear inside `AdditionalFields` with their actual field name.
 
 Using specifications vocabulary, `AdditionalFields`'s key contains the _Description_ and `AdditionalFields`'s value contains the _Value_.
 
 
-### MP4/M4A/M4B
+### ID3v2 / GEOB
+
+Non-standard fields persisted using the `GEOB` ("Encapsulated object") field code appear inside `AdditionalFields` with a key comprised of their content description prepended with `GEOB.`.
+
+Using specifications vocabulary, `AdditionalFields`'s key contains the _Content description_ and `AdditionalFields`'s value contains the _Encapsulated object_.
+
+NB : The Encapsulated object is serialized as a string encoded with ISO-8859-1.
+
+
+### MP4, M4A, M4B
 
 Non-standard fields persisted using the `----` field code appear prepended with `----` inside `AdditionalFields` (e.g. if you saved `<name>=my.namespace:MY_CUSTOM_FIELD`, the corresponding `AdditionalFields` key will read `----:my.namespace:MY_CUSTOM_FIELD`)
 
@@ -35,17 +44,29 @@ When the metadata container has a "wildcard" field type that can host custom fie
 
 If not, the field is ignored and a warning message will be logged to [the ATL logger](https://github.com/Zeugma440/atldotnet/wiki/2.-Software-Architecture#focus--logging).
 
+
 ## Specifics
 
 For any given input field with `<name>` and `<value>` stored into `AdditionalFields` for writing :
 
-### ID3v2
+### ID3v2 / TXXX
 
 Any field that is outside predefined standards is converted into a `TXXX` field, using the following convention :
-* Code : `TXXX`
+* ID : `TXXX`
 * Value : `<name>` `\0` `<value>` (where, according to specs, `<name>` is the _Description_ and `<value>` is the _Value_)
 
-### MP4/M4A/M4B
+### ID3v2 / GEOB
+
+Any field that is provided with a key in the form of `GEOB.<something>` is converted into a `GEOB` field, using the following convention :
+* ID : `GEOB`
+* Text encoding : ISO-8859-1 (hardcoded for now)
+* MIME type : application/octet-stream (hardcoded for now)
+* Filename : empty (no value; hardcoded for now)
+* Content description : `<name>`
+* Encapsulated object: `<value>`
+
+
+### MP4, M4A, M4B
 
 * If `<name>` starts with `WM/`, the field is part of the specific Microsoft `Xtra` atom and is written there;
 * If `<name>` is longer than 4 characters, ATL tries to create the field a `----` custom field. To do that, `<name>` **must** contain a namespace. You must provide it by formatting `<name>` in two possible ways :
