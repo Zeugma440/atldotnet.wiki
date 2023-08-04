@@ -33,10 +33,6 @@ Contrary to writing operations that may involve moving a lot of bytes inside the
 From an architectural point of view, implementing an `async` variant of a given method involves duplicating and refactoring code, introducing complexity (best case) and creating duplicate chunks of code (worst case). I won't go that way if there's no obvious tradeoff.
 
 
-# Why can't you just maintain the `async` methods and ditch the others ?
+# In the source code, I can only see `async` writing methods. Where are the `sync` ones ?
 
-Since the very beginning, ATL has been designed with performance in mind, regardless of what kind of app is using it.
-
-My benchmarks have clearly shown that an `async` method always runs slower than its direct equivalent, up to a factor of 14x in certain cases.
-
-That's why, even though it requires a little more maintenance, both kind of methods will keep being available.
+Since ATL v5, `sync` variants are automatically generated at build-time by the excellent https://github.com/zompinc/sync-method-generator library, which allows me to focus on maintaining and testing the `async` variant only, preventing duplicated code from sprawling over the library as it was the case on previous versions.
