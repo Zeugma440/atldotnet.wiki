@@ -8,7 +8,7 @@ A given field is considered "non standard" when :
 # How does ATL handle them at read time ?
 
 * If they are mapped to a standard ATL field, they appear as such (e.g. MP4 where `----:com.apple.iTunes:CONDUCTOR` which is mapped as `IMetaData.Conductor`;
-* If not, will appear as a key-value pair inside `AdditionalFields`.
+* If not, they appear as a key-value pair inside `IMetaData.AdditionalFields`.
 
 ## Specifics
 
@@ -30,8 +30,9 @@ NB : The Encapsulated object is serialized as a string encoded with ISO-8859-1.
 
 ### MP4, M4A, M4B
 
-Non-standard fields persisted using the `----` field code appear prepended with `----` inside `AdditionalFields` (e.g. if you saved `<name>=my.namespace:MY_CUSTOM_FIELD`, the corresponding `AdditionalFields` key will read `----:my.namespace:MY_CUSTOM_FIELD`)
+Any non-standard field persisted using the `----` field code and the `com.apple.iTunes` namespace will appear inside `IMetaData.AdditionalFields` with its bare name (e.g. if the file contains `----:com.apple.iTunes:MY_CUSTOM_FIELD`, the corresponding `AdditionalFields` key will read `"MY_CUSTOM_FIELD"`)
 
+Any non-standard field persisted using the `----` field code and any other namespace will appear inside `IMetaData.AdditionalFields` with its complete name (e.g. if the file contains `----:my.namespace:MY_CUSTOM_FIELD`, the corresponding `AdditionalFields` key will read `"----:my.namespace:MY_CUSTOM_FIELD"`)
 
 
 # How does ATL handle them at write time ?
@@ -69,10 +70,10 @@ Any field that is provided with a key in the form of `GEOB.<something>` is conve
 ### MP4, M4A, M4B
 
 * If `<name>` starts with `WM/`, the field is part of the specific Microsoft `Xtra` atom and is written there;
-* If `<name>` is longer than 4 characters, ATL tries to create the field a `----` custom field. To do that, `<name>` **must** contain a namespace. You must provide it by formatting `<name>` in two possible ways :
-  * `----` `:` `namespace` `:` `field name`
-  * `namespace` `:` `field name`
-* If no namespace is provided, the field is ignored
+* If `<name>` is 4 characters or shorter, the field will be persisted as a standard atom;
+* If `<name>` is longer than 4 characters
+  * If you provide just a bare name (e.g. `"MY_CUSTOM_FIELD"`), it will be persisted as a `----` custom atom, using the `com.apple.iTunes` namespace
+  * If you provide a namespace using the `:` separator (e.g. `"my.namespace:MY_CUSTOM_FIELD"` or `"----:my.namespace:MY_CUSTOM_FIELD"`), it will be persisted as a `----` custom atom, using the namespace you provided
 
 
 ### AIFF
