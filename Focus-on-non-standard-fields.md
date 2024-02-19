@@ -28,6 +28,15 @@ Using specifications vocabulary, `AdditionalFields`'s key contains the _Content 
 NB : The Encapsulated object is serialized as a string encoded with ISO-8859-1.
 
 
+### ID3v2 / PRIV (v5.20+)
+
+Non-standard fields persisted using the `PRIV` ("Private frame") field code appear inside `AdditionalFields` with a key comprised of their content description prepended with `PRIV.`.
+
+Using specifications vocabulary, `AdditionalFields`'s key contains the _Owner identifier_ and `AdditionalFields`'s value contains the _Private data_.
+
+NB : The Encapsulated object is serialized as a string encoded with ISO-8859-1.
+
+
 ### MP4, M4A, M4B
 
 Any non-standard field persisted using the `----` field code and the `com.apple.iTunes` namespace will appear inside `IMetaData.AdditionalFields` with its bare name (e.g. if the file contains `----:com.apple.iTunes:MY_CUSTOM_FIELD`, the corresponding `AdditionalFields` key will read `"MY_CUSTOM_FIELD"`)
@@ -64,7 +73,14 @@ Any field that is provided with a key in the form of `GEOB.<something>` is conve
 * MIME type : application/octet-stream (hardcoded for now)
 * Filename : empty (no value; hardcoded for now)
 * Content description : `<something>` (NB : `<name>` has the form `GEOB.<something>`)
-* Encapsulated object: `<value>`
+* Encapsulated object : `<value>`
+
+### ID3v2 / PRIV (v5.20+)
+
+Any field that is provided with a key in the form of `PRIV.<something>` is converted into a `PRIV` field, using the following convention :
+* ID : `PRIV`
+* Owner identifier : `<something>` (NB : `<name>` has the form `PRIV.<something>`)
+* Private data : `<value>`
 
 
 ### MP4, M4A, M4B
