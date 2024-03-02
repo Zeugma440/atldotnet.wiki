@@ -48,7 +48,7 @@ Any non-standard field persisted using the `----` field code and any other names
 
 Any field persisted using an `uuid` node appears inside `IMetaData.AdditionalFields` with the `uuid.` prefix followed by its UUID in hexadecimal format (e.g. `uuid.BE7ACFCB97A942E89C71999491E3AFAC`).
 
-NB : The value of the field deserialized as a string encoded with UTF-8.
+NB : The value of the field is deserialized as a string encoded with UTF-8.
 
 
 # How does ATL handle them at write time ?
