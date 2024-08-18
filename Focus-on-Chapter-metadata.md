@@ -10,7 +10,7 @@ ID3v2 | CHAP / CTOC | Start timestamp, End timestamp, Start frame, End Frame, Ti
 Vorbis | CHAPTERnnnXXX | Start timestamp, title, URL | [Link](https://wiki.xiph.org/Chapter_Extension) | Purely text-based, simple and efficient
 MP4 | "Quicktime" chapters | Duration, title, attached picture | [Link](https://developer.apple.com/standards/qtff-2001.pdf) - short paragraph about chapter lists | Text data muxed into the media stream (akin to subtitles) -> complex to read and write
 MP4 | "Nero" chapters (CHPL) | Start timestamp, title | None | Metadata-based -> simpler to use than QT chapters |
-Matroska | `Chapters` Element | Start timestamp, title | [Basic](https://matroska.org/technical/diagram.html) / [Advanced](https://github.com/hubblec4/Matroska-Chapters-Specs/blob/master/chapters.md) | Basic implementation goes straight to the point; optional advanced features to create subchapters and menus
+Matroska | `Chapters` Element | Start timestamp, title | [Basic](https://matroska.org/technical/diagram.html) / [Advanced](https://github.com/hubblec4/Matroska-Chapters-Specs/blob/master/chapters.md) | Basic implementation goes straight to the point; optional advanced features to create variants called "editions", subchapters and menus
 
 ## ID3v2
 
@@ -97,6 +97,11 @@ Matroska has its own data structure to describe chapters through the `Chapters` 
 The [official doc](https://matroska.org/technical/diagram.html) does a good job at describing its contents.
 
 **chapterEditor**'s dev went down the rabbit hole of describing [all advanced use cases and features of Matroska chapters](https://github.com/hubblec4/Matroska-Chapters-Specs/blob/master/chapters.md), which looks quite overwhelming.
+
+A few advanced features worth noting :
+- "Editions", which can be used to create alternate versions of the same media (e.g. series episode with and without opening credits, alternate cut...)
+- Subchapters within chapters (= nested `ChapterAtom`s, technically speaking)
+- Menus
 
 
 ## Other formats
