@@ -10,6 +10,7 @@ ID3v2 | CHAP / CTOC | Start timestamp, End timestamp, Start frame, End Frame, Ti
 Vorbis | CHAPTERnnnXXX | Start timestamp, title, URL | [Link](https://wiki.xiph.org/Chapter_Extension) | Purely text-based, simple and efficient
 MP4 | "Quicktime" chapters | Duration, title, attached picture | [Link](https://developer.apple.com/standards/qtff-2001.pdf) - short paragraph about chapter lists | Text data muxed into the media stream (akin to subtitles) -> complex to read and write
 MP4 | "Nero" chapters (CHPL) | Start timestamp, title | None | Metadata-based -> simpler to use than QT chapters |
+Matroska | `Chapters` Element | Start timestamp, title | [Basic](https://matroska.org/technical/diagram.html) / [Advanced](https://github.com/hubblec4/Matroska-Chapters-Specs/blob/master/chapters.md) | Basic implementation goes straight to the point; optional advanced features to create subchapters and menus
 
 ## ID3v2
 
@@ -87,6 +88,15 @@ To my knowledge, understanding of Nero chapters comes from retro-engineering, as
 NB1 : Quicktime player, iTunes and the built-in iOS audiobook player support Quicktime chapters only, and ignore Nero chapters entirely.
 
 NB2 : Some players such as VLC seem to fail reading Nero chapters properly when there are more than 255 of them, for instance on (very) long audiobooks. As the Nero structure actually allows for any number of chapters to be written, I'm unsure if this is a bug or a part of the Nero standard I'm unaware of...
+
+
+## Matroska
+
+Matroska has its own data structure to describe chapters through the `Chapters` Element.
+
+The [official doc](https://matroska.org/technical/diagram.html) does a good job at describing its contents.
+
+**chapterEditor**'s dev went down the rabbit hole of describing [all advanced use cases and features of Matroska chapters](https://github.com/hubblec4/Matroska-Chapters-Specs/blob/master/chapters.md), which looks quite overwhelming.
 
 
 ## Other formats
