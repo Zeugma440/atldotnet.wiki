@@ -10,7 +10,7 @@ ID3v2 | CHAP / CTOC | Start timestamp, End timestamp, Start frame, End Frame, Ti
 Vorbis | CHAPTERnnnXXX | Start timestamp, title, URL | [Link](https://wiki.xiph.org/Chapter_Extension) | Purely text-based, simple and efficient
 MP4 | "Quicktime" chapters | Duration, title, attached picture | [Link](https://developer.apple.com/standards/qtff-2001.pdf) - short paragraph about chapter lists | Text data muxed into the media stream (akin to subtitles) -> complex to read and write
 MP4 | "Nero" chapters (CHPL) | Start timestamp, title | None | Metadata-based -> simpler to use than QT chapters |
-Matroska | `Chapters` Element | Start timestamp, title | [Basic](https://matroska.org/technical/diagram.html) / [Advanced](https://github.com/hubblec4/Matroska-Chapters-Specs/blob/master/chapters.md) | Basic implementation goes straight to the point; optional advanced features to create variants called "editions", subchapters and menus
+Matroska | `Chapters` Element | Start timestamp, title | [Basic](https://matroska.org/technical/diagram.html) / [Advanced](https://github.com/hubblec4/Matroska-Chapters-Specs/blob/master/chapters.md) | Metadata-based, using Matroska Elements
 
 ## ID3v2
 
