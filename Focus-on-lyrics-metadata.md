@@ -8,8 +8,8 @@ ID3v1 | None | N/A |  |
 APE tag | `LYRICS` | Unsynchronized | N/A | Plain text data
 ID3v2 | `USLT` | Unsynchronized | N/A | Plain text data
 ID3v2 | `SYLT` | Synchronized | [ID3v2.3](https://id3.org/id3v2.3.0#sec4.10) / [ID3v2.4](https://id3.org/id3v2.4.0-frames) | 
-Vorbis | `LYRICS` | Unsychronized | N/A | Plain text data
-MP4 | `©lyr` | Unsychronized | N/A | Plain text data
+Vorbis | `LYRICS` | Unsynchronized | N/A | Plain text data
+MP4 | `©lyr` | Unsynchronized | N/A | Plain text data
 Matroska | `track.lyrics` | Unsynchronized | N/A | Plain text data
 Windows Media | `WM/Lyrics` | Unsynchronized | N/A | Plain text data
 
@@ -32,3 +32,5 @@ Standard | Specifications | Notes
 LRC | [Link](https://en.wikipedia.org/wiki/LRC_(file_format)) | 'LRC A2' extension allows to time groups of words inside a phrase
 SRT | [Link](https://loc.gov/preservation/digital/formats//fdd/fdd000569.shtml) | 
 ASS/SSA | [Link](http://www.tcax.org/docs/ass-specs.htm) | Not supported (yet) by ATL
+
+When encountering such data, ATL automatically parses it into a `LyricsInfo.SynchronizedLyrics` structure.
