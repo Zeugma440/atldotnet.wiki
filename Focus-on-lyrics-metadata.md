@@ -32,5 +32,6 @@ Standard | Specifications | Notes
 LRC | [Link](https://en.wikipedia.org/wiki/LRC_(file_format)) | 'LRC A2' extension allows to time groups of words inside a phrase
 SRT | [Link](https://loc.gov/preservation/digital/formats//fdd/fdd000569.shtml) | 
 ASS/SSA | [Link](http://www.tcax.org/docs/ass-specs.htm) | Not supported (yet) by ATL
+TTML | [Link](https://www.w3.org/TR/ttml1/) | Not supported (yet) by ATL
 
 When encountering such data, ATL automatically parses it into a `LyricsInfo.SynchronizedLyrics` structure.
